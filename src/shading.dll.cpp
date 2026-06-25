@@ -13,7 +13,14 @@ extern "C" void __cdecl _free(void *);
 extern "C" int __cdecl strcmp(const char *, const char *);
 extern "C" int __cdecl memcmp(const void *, const void *, unsigned int);
 extern "C" void *__cdecl memset(void *, int, unsigned int);
+extern "C" void *__cdecl memcpy(void *, const void *, unsigned int);
+extern "C" unsigned int __cdecl strlen(const char *);
+extern "C" __declspec(dllimport) char *__cdecl strncpy(char *, const char *, unsigned int);
+extern "C" __declspec(dllimport) char *__cdecl _strlwr(char *);
 extern "C" __declspec(dllimport) struct ICOManager *__cdecl DACOM_Acquire(void);
+extern "C" __declspec(dllimport) void *__stdcall GetProcessHeap(void);
+extern "C" __declspec(dllimport) int __stdcall HeapFree(void *, unsigned long, void *);
+extern "C" __declspec(dllimport) void *__stdcall HeapAlloc(void *, unsigned long, unsigned int);
 
 // ---- DACom interface tables (plain structs, explicit vtables) ----
 
@@ -107,7 +114,7 @@ struct Material
     virtual int vf58_init(DACOMDESC *) = 0;                             // 0x58 (thiscall)
     virtual void __stdcall vf5C() = 0;                                  // 0x5C
     virtual void __stdcall vf60() = 0;                                  // 0x60
-    virtual void __stdcall vf64() = 0;                                  // 0x64
+    virtual char vf64(U32, int, int) = 0;                              // 0x64 (thiscall)
     virtual void vf68(U32, void *, void *) = 0;                         // 0x68 (thiscall)
     virtual U32 vf6C_get_texture_options(void **) = 0;                  // 0x6C (thiscall)
     virtual void **vf70(int) = 0;                                       // 0x70 (thiscall)
@@ -384,4 +391,73 @@ extern "C" unsigned int __cdecl sub_6EB1630(unsigned int n4, int a2)
     case 1: return (n4 >> 2) & 3;
     default: return 0;
     }
+}
+
+// free a texture-option value by its type tag (5/7 = heap string, 6 = interface)
+extern "C" int __fastcall sub_6EB1660(int *thisp, int edx_unused)
+{
+    int result;
+    switch (*thisp)
+    {
+    case 5:
+    case 7:
+        result = thisp[1];
+        if (result)
+        {
+            result = HeapFree(GetProcessHeap(), 0, (void *)thisp[1]);
+            thisp[1] = 0;
+        }
+        break;
+    case 6:
+        result = thisp[1];
+        thisp[1] = 0;
+        if (result)
+        {
+            result = (*(int(__stdcall **)(int))(*(int *)result + 8))(result);
+            thisp[1] = 0;
+            return result;
+        }
+        break;
+    default:
+        result = *thisp - 7;
+        thisp[1] = 0;
+        return result;
+    }
+    thisp[1] = 0;
+    return result;
+}
+
+// validate option index then forward to per-option get/set vtable methods
+extern "C" int __stdcall sub_6EB2030(int a1, unsigned int a2, int a3)
+{
+    Material *self = (Material *)a1;
+    unsigned int count = self->vf6C_get_texture_options((void **)&a1);
+    if (count <= a2)
+        return -1;
+    if (!self->vf64(a2, a1 + 76 * a2, a3))
+        return -1;
+    self->vf68(a2, (void *)(a1 + 76 * a2), (void *)a3);
+    return 0;
+}
+
+// set a lowercased, length-clamped (<=64) copy of a string property at +0x14
+extern "C" int __stdcall sub_6EB1A50(int a1, char *Source)
+{
+    int result;
+    _free(*(void **)(a1 + 20));
+    result = 0;
+    *(int *)(a1 + 20) = 0;
+    if (Source)
+    {
+        unsigned int n64 = strlen(Source) + 1;
+        if (n64 > 0x40)
+            n64 = 64;
+        char *Destination = (char *)operator new(n64);
+        *(int *)(a1 + 20) = (int)Destination;
+        strncpy(Destination, Source, n64);
+        *(char *)(n64 + *(int *)(a1 + 20) - 1) = 0;
+        _strlwr(*(char **)(a1 + 20));
+        result = 0;
+    }
+    return result;
 }
