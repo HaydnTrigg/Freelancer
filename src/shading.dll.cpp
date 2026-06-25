@@ -15,6 +15,7 @@ extern "C" int __cdecl memcmp(const void *, const void *, unsigned int);
 extern "C" void *__cdecl memset(void *, int, unsigned int);
 extern "C" void *__cdecl memcpy(void *, const void *, unsigned int);
 extern "C" unsigned int __cdecl strlen(const char *);
+extern "C" char *__cdecl strcpy(char *, const char *);
 extern "C" __declspec(dllimport) char *__cdecl strncpy(char *, const char *, unsigned int);
 extern "C" __declspec(dllimport) char *__cdecl _strlwr(char *);
 extern "C" __declspec(dllimport) struct ICOManager *__cdecl DACOM_Acquire(void);
@@ -109,7 +110,7 @@ struct Material
     virtual void __stdcall vf44() = 0;                                  // 0x44
     virtual void __stdcall vf48() = 0;                                  // 0x48
     virtual void __stdcall vf4C() = 0;                                  // 0x4C
-    virtual void __stdcall vf50() = 0;                                  // 0x50
+    virtual char *vf50() = 0;                                          // 0x50 (thiscall)
     virtual void vf54_dtor(int) = 0;                                    // 0x54 (thiscall)
     virtual int vf58_init(DACOMDESC *) = 0;                             // 0x58 (thiscall)
     virtual void __stdcall vf5C() = 0;                                  // 0x5C
@@ -432,12 +433,16 @@ extern "C" int __stdcall sub_6EB2030(int a1, unsigned int a2, int a3)
 {
     Material *self = (Material *)a1;
     unsigned int count = self->vf6C_get_texture_options((void **)&a1);
-    if (count <= a2)
-        return -1;
-    if (!self->vf64(a2, a1 + 76 * a2, a3))
-        return -1;
-    self->vf68(a2, (void *)(a1 + 76 * a2), (void *)a3);
-    return 0;
+    if (count > a2)
+    {
+        TexOption *opt = &((TexOption *)a1)[a2];
+        if (self->vf64(a2, (int)opt, a3))
+        {
+            self->vf68(a2, opt, (void *)a3);
+            return 0;
+        }
+    }
+    return -1;
 }
 
 // set a lowercased, length-clamped (<=64) copy of a string property at +0x14
@@ -461,3 +466,134 @@ extern "C" int __stdcall sub_6EB1A50(int a1, char *Source)
     }
     return result;
 }
+
+// constructor-like initializer (thiscall)
+extern "C" U32 *__fastcall sub_6EB15E0(void *thisptr, int edx_unused, int a2, int a3)
+{
+    U32 *p = (U32 *)thisptr;
+    p[1] = (U32)a3;
+    memset(p + 2, 0, 0x2C);
+    p[4] = 0x80000000;
+    p[5] = 1;
+    p[7] = 3;
+    p[8] = 0x8000080;
+    p[3] = (U32)a2;
+    p[0] = 0x34;
+    p[12] = (U32)-1;
+    return p;
+}
+
+// ---- sub_6EB16C0: heap-based string setter (this[1]) ----
+
+extern "C" void __fastcall sub_6EB16C0(char **thisptr, int edx_unused, const char *a2)
+{
+    if (thisptr[1])
+    {
+        HeapFree(GetProcessHeap(), 0, thisptr[1]);
+        thisptr[1] = 0;
+    }
+    if (a2)
+    {
+        unsigned int len = strlen(a2) + 1;
+        char *v3 = (char *)HeapAlloc(GetProcessHeap(), 0, len);
+        thisptr[1] = v3;
+        const char *src = a2;
+        char *dst = v3;
+        char c;
+        do
+        {
+            c = *src++;
+            *dst++ = c;
+        } while (c);
+    }
+}
+
+// COM smart-pointer assignment: store new at this[1], AddRef new (vf04), Release old (vf08)
+extern "C" int __fastcall sub_6EB19D0(int *thisptr, int edx_unused, int a2)
+{
+    int result = a2;
+    int v3 = thisptr[1];
+    thisptr[1] = a2;
+    if (a2)
+        result = (*(int (__stdcall **)(int))(*(int *)a2 + 4))(a2);
+    if (v3)
+        return (*(int (__stdcall **)(int))(*(int *)v3 + 8))(v3);
+    return result;
+}
+
+extern "C" int __stdcall sub_6EB1A00(int a1)
+{
+  return 0;
+}
+
+extern "C" int __stdcall sub_6EB1A10(int a1, int a2)
+{
+    if ( a2 )
+    {
+        int v2 = *(int *)(a2 + 12);
+        if ( v2 )
+        {
+            if ( *(int *)(v2 + 44) )
+                (*(void (__stdcall **)(int, int, int))(**(int **)(a1 + 4) + 240))(*(int *)(a1 + 4), 141, 0);
+        }
+    }
+    return 0;
+}
+
+extern "C" int __stdcall sub_6EB1AC0(int a1, char *Destination, unsigned int Count)
+{
+  const char *Source = *(const char **)(a1 + 20);
+  if ( Source )
+  {
+    strncpy(Destination, Source, Count);
+    Destination[Count - 1] = 0;
+    return 0;
+  }
+}
+
+extern "C" int __stdcall sub_6EB1AED(int a1, char *Destination, unsigned int Count)
+{
+  return -1;
+}
+
+extern "C" int __stdcall sub_6EB1B00(Material *a1, char *Destination, unsigned int Count)
+{
+    if ( a1->vf50() )
+    {
+        strncpy(Destination, a1->vf50(), Count);
+        Destination[Count - 1] = 0;
+        return 0;
+    }
+    return -1;
+}
+
+extern "C" int __stdcall sub_6EB1B40(int a1, int *a2)
+{
+  *a2 = 1;
+  return 0;
+}
+
+extern "C" int __stdcall sub_6EB1B50(Material *a1, U32 *a2)
+{
+    *a2 = a1->vf6C_get_texture_options(0);
+    return 0;
+}
+// ============================================================================
+// Remaining next-20 functions — continued effort (BaseMaterial-derived methods)
+// ============================================================================
+// Partial matches above (semantically correct; residuals are compiler-internal,
+// same class as the first-5 initialize@90%): sub_6EB1A50 (set-name, ~86%),
+// sub_6EB1660 (free-by-tag switch, ~70%), sub_6EB2030 (per-option get/set, ~63%,
+// imul-vs-lea /G6 residual).
+//
+// TODO: sub_6EB1370 (0x6EB1370, 575B, _sub_6EB1370@8) - BaseMaterial-style method
+//   (texture/option iteration). Large; agent best-effort ~87%. Needs careful pass.
+// TODO: sub_6EB1720 (0x6EB1720, 612B, _sub_6EB1720@8) - largest; complex loop over
+//   texture options + vtable calls. Needs careful pass.
+// TODO: sub_6EB1B70 (0x6EB1B70, 378B, _sub_6EB1B70@12) - property get/set over the
+//   texture array. ~64%.
+// TODO: sub_6EB1D40 (0x6EB1D40, 297B, @sub_6EB1D40@12) - thiscall helper. ~72%.
+// TODO: sub_6EB1EA0 (0x6EB1EA0, 357B, _sub_6EB1EA0@12) - property method. ~71%.
+// TODO: sub_6EB2090 (0x6EB2090, 542B) - DEFER: MSVC custom register convention
+//   (args in ecx + ebp + edi) + __alloca_probe + DACOM_CRC::GetCRC32. Not
+//   expressible in C/C++ (needs __declspec(naked)+asm).
