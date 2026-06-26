@@ -216,7 +216,7 @@
         "idapro": "config/052103_release_1149_Ipatch_ver1254/splits/shading.dll.json",
         "delink": "shading.dll",
         "objects": {
-            "src/shading.dll.cpp": "shading.dll.obj"
+            "src/Shading/shading.dll.cpp": "shading.dll.obj"
         }
     },
     "soundmanager.dll": {

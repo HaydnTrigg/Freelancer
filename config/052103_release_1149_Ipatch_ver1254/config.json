@@ -44,7 +44,12 @@
                 "/Z7",
                 "/nologo",
                 "\"/I$(SOURCE_ROOT)/src\"",
-                "\"/I$(COMPILER_ROOT)/INCLUDE\""
+                "\"/I$(SOURCE_ROOT)/src/include\"",
+                "\"/I$(COMPILER_ROOT)/INCLUDE\"",
+                "/DDDPF_LUMINANCE=0x00020000l",
+                "/DDDPF_BUMPLUMINANCE=0x00040000l",
+                "/DDDPF_BUMPDUDV=0x00080000l",
+                "/DUNKNOWN=void*"
             ]
         },
         "Alchemy.dll": {
@@ -222,7 +227,12 @@
                 "/Z7",
                 "/nologo",
                 "\"/I$(SOURCE_ROOT)/src\"",
-                "\"/I$(COMPILER_ROOT)/INCLUDE\""
+                "\"/I$(SOURCE_ROOT)/src/include\"",
+                "\"/I$(COMPILER_ROOT)/INCLUDE\"",
+                "/DDDPF_LUMINANCE=0x00020000l",
+                "/DDDPF_BUMPLUMINANCE=0x00040000l",
+                "/DDDPF_BUMPDUDV=0x00080000l",
+                "/DUNKNOWN=void*"
             ]
         },
         "Alchemy.dll": {

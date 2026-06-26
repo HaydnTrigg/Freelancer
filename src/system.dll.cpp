@@ -46,8 +46,8 @@ enum GENRESULT
 };
 
 #define DACOM_API __stdcall
-#define DACOM_DEFMETHOD(method) virtual GENRESULT DACOM_API method
-#define DACOM_DEFMETHOD_(type, method) virtual type DACOM_API method
+#define DEFMETHOD(method) virtual GENRESULT DACOM_API method
+#define DEFMETHOD_(type, method) virtual type DACOM_API method
 #define DACOM_NO_VTABLE __declspec(novtable)
 #define DACOM_LOW_PRIORITY 0x40000000
 
@@ -90,31 +90,31 @@ struct AGGDESC : public DACOMDESC
 
 struct DACOM_NO_VTABLE IDAComponent
 {
-    DACOM_DEFMETHOD(QueryInterface)(const C8 *interface_name, void **instance) = 0;
-    DACOM_DEFMETHOD_(U32, AddRef)(void) = 0;
-    DACOM_DEFMETHOD_(U32, Release)(void) = 0;
+    DEFMETHOD(QueryInterface)(const C8 *interface_name, void **instance) = 0;
+    DEFMETHOD_(U32, AddRef)(void) = 0;
+    DEFMETHOD_(U32, Release)(void) = 0;
 };
 
 struct DACOM_NO_VTABLE IComponentFactory : public IDAComponent
 {
-    DACOM_DEFMETHOD(CreateInstance)(DACOMDESC *descriptor, void **instance) = 0;
+    DEFMETHOD(CreateInstance)(DACOMDESC *descriptor, void **instance) = 0;
 };
 
 struct DACOM_NO_VTABLE IAggregateComponent : public IDAComponent
 {
-    DACOM_DEFMETHOD(Initialize)(void) = 0;
+    DEFMETHOD(Initialize)(void) = 0;
 };
 
 struct DACOM_NO_VTABLE ISystemComponent : public IAggregateComponent
 {
-    DACOM_DEFMETHOD_(void, Update)(void) = 0;
+    DEFMETHOD_(void, Update)(void) = 0;
 };
 
 struct DACOM_NO_VTABLE ISystemContainer : public ISystemComponent
 {
-    DACOM_DEFMETHOD(LoadSystemComponents)(void) = 0;
-    DACOM_DEFMETHOD(Shutdown)(void) = 0;
-    DACOM_DEFMETHOD(AddComponent)(const AGGDESC *descriptor) = 0;
+    DEFMETHOD(LoadSystemComponents)(void) = 0;
+    DEFMETHOD(Shutdown)(void) = 0;
+    DEFMETHOD(AddComponent)(const AGGDESC *descriptor) = 0;
 };
 
 struct IDAConnectionPoint;
@@ -122,29 +122,29 @@ typedef BOOL32(__stdcall *CONNCONTAINER_ENUM_PROC)(struct IDAConnectionPointCont
 
 struct DACOM_NO_VTABLE IDAConnectionPointContainer : public IDAComponent
 {
-    DACOM_DEFMETHOD(FindConnectionPoint)(const C8 *connectionName, struct IDAConnectionPoint **connPoint) = 0;
-    DACOM_DEFMETHOD_(BOOL32, EnumerateConnectionPoints)(CONNCONTAINER_ENUM_PROC proc, void *context) = 0;
+    DEFMETHOD(FindConnectionPoint)(const C8 *connectionName, struct IDAConnectionPoint **connPoint) = 0;
+    DEFMETHOD_(BOOL32, EnumerateConnectionPoints)(CONNCONTAINER_ENUM_PROC proc, void *context) = 0;
 };
 
 struct DACOM_NO_VTABLE IProfileParser : public IDAComponent
 {
-    DACOM_DEFMETHOD(Initialize)(const C8 *fileName, int access) = 0;
-    DACOM_DEFMETHOD_(BOOL32, EnumerateSections)(void *proc, void *context) = 0;
-    DACOM_DEFMETHOD_(HANDLE, CreateSection)(const C8 *sectionName, int mode) = 0;
-    DACOM_DEFMETHOD_(BOOL32, CloseSection)(HANDLE hSection) = 0;
-    DACOM_DEFMETHOD_(U32, ReadProfileLine)(HANDLE hSection, U32 lineNumber, C8 *buffer, U32 bufferSize) = 0;
-    DACOM_DEFMETHOD_(U32, ReadKeyValue)(HANDLE hSection, const C8 *keyName, C8 *buffer, U32 bufferSize) = 0;
+    DEFMETHOD(Initialize)(const C8 *fileName, int access) = 0;
+    DEFMETHOD_(BOOL32, EnumerateSections)(void *proc, void *context) = 0;
+    DEFMETHOD_(HANDLE, CreateSection)(const C8 *sectionName, int mode) = 0;
+    DEFMETHOD_(BOOL32, CloseSection)(HANDLE hSection) = 0;
+    DEFMETHOD_(U32, ReadProfileLine)(HANDLE hSection, U32 lineNumber, C8 *buffer, U32 bufferSize) = 0;
+    DEFMETHOD_(U32, ReadKeyValue)(HANDLE hSection, const C8 *keyName, C8 *buffer, U32 bufferSize) = 0;
 };
 
 struct DACOM_NO_VTABLE ICOManager : public IComponentFactory
 {
-    DACOM_DEFMETHOD(RegisterComponent)(IComponentFactory *component, const C8 *interface_name, U32 priority) = 0;
-    DACOM_DEFMETHOD(UnregisterComponent)(IComponentFactory *component, const C8 *interface_name) = 0;
-    DACOM_DEFMETHOD(EnumerateComponents)(const C8 *interface_name, void *callback, void *context) = 0;
-    DACOM_DEFMETHOD(AddLibrary)(const C8 *DLL_filename) = 0;
-    DACOM_DEFMETHOD(RemoveLibrary)(const C8 *DLL_filename) = 0;
-    DACOM_DEFMETHOD(ShutDown)(void) = 0;
-    DACOM_DEFMETHOD(SetINIConfig)(const C8 *info, U32 flags) = 0;
+    DEFMETHOD(RegisterComponent)(IComponentFactory *component, const C8 *interface_name, U32 priority) = 0;
+    DEFMETHOD(UnregisterComponent)(IComponentFactory *component, const C8 *interface_name) = 0;
+    DEFMETHOD(EnumerateComponents)(const C8 *interface_name, void *callback, void *context) = 0;
+    DEFMETHOD(AddLibrary)(const C8 *DLL_filename) = 0;
+    DEFMETHOD(RemoveLibrary)(const C8 *DLL_filename) = 0;
+    DEFMETHOD(ShutDown)(void) = 0;
+    DEFMETHOD(SetINIConfig)(const C8 *info, U32 flags) = 0;
 };
 
 extern "C"
@@ -179,9 +179,9 @@ struct DAComponent : public Base
 {
     U32 ref_count;
     DAComponent(void) { ref_count = 1; }
-    DACOM_DEFMETHOD(QueryInterface)(const C8 *interface_name, void **instance);
-    DACOM_DEFMETHOD_(U32, AddRef)(void);
-    DACOM_DEFMETHOD_(U32, Release)(void);
+    DEFMETHOD(QueryInterface)(const C8 *interface_name, void **instance);
+    DEFMETHOD_(U32, AddRef)(void);
+    DEFMETHOD_(U32, Release)(void);
 };
 
 template <class Base>
@@ -238,9 +238,9 @@ struct DAComponentInner : public IDAComponent
         ref_count = 1;
         owner = _owner;
     }
-    DACOM_DEFMETHOD(QueryInterface)(const C8 *interface_name, void **instance);
-    DACOM_DEFMETHOD_(U32, AddRef)(void);
-    DACOM_DEFMETHOD_(U32, Release)(void);
+    DEFMETHOD(QueryInterface)(const C8 *interface_name, void **instance);
+    DEFMETHOD_(U32, AddRef)(void);
+    DEFMETHOD_(U32, Release)(void);
 };
 
 template <class Type>
@@ -330,7 +330,7 @@ ICOManager *DACOM;   // Handle to component manager
 struct SysConInner : public DAComponentInner<SystemContainer>
 {
     SysConInner(SystemContainer *_owner) : DAComponentInner<SystemContainer>(_owner) {}
-    DACOM_DEFMETHOD(QueryInterface)(const C8 *interface_name, void **instance);
+    DEFMETHOD(QueryInterface)(const C8 *interface_name, void **instance);
 };
 
 #define CLSID_SystemContainer "SystemContainer"
@@ -370,17 +370,17 @@ struct SystemContainer : public ISystemContainer, IDAConnectionPointContainer
 
     DA_HEAP_DEFINE_NEW_OPERATOR(SystemContainer);
 
-    DACOM_DEFMETHOD(QueryInterface)(const C8 *interface_name, void **instance);
-    DACOM_DEFMETHOD_(U32, AddRef)(void);
-    DACOM_DEFMETHOD_(U32, Release)(void);
+    DEFMETHOD(QueryInterface)(const C8 *interface_name, void **instance);
+    DEFMETHOD_(U32, AddRef)(void);
+    DEFMETHOD_(U32, Release)(void);
 
-    DACOM_DEFMETHOD(LoadSystemComponents)(void);
-    DACOM_DEFMETHOD(Shutdown)(void);
-    DACOM_DEFMETHOD(AddComponent)(const AGGDESC *descriptor);
-    DACOM_DEFMETHOD(Initialize)(void);
-    DACOM_DEFMETHOD_(void, Update)(void);
-    DACOM_DEFMETHOD(FindConnectionPoint)(const C8 *connectionName, struct IDAConnectionPoint **connPoint);
-    DACOM_DEFMETHOD_(BOOL32, EnumerateConnectionPoints)(CONNCONTAINER_ENUM_PROC proc, void *context);
+    DEFMETHOD(LoadSystemComponents)(void);
+    DEFMETHOD(Shutdown)(void);
+    DEFMETHOD(AddComponent)(const AGGDESC *descriptor);
+    DEFMETHOD(Initialize)(void);
+    DEFMETHOD_(void, Update)(void);
+    DEFMETHOD(FindConnectionPoint)(const C8 *connectionName, struct IDAConnectionPoint **connPoint);
+    DEFMETHOD_(BOOL32, EnumerateConnectionPoints)(CONNCONTAINER_ENUM_PROC proc, void *context);
 
     IDAComponent *getBase(void) { return static_cast<ISystemContainer *>(this); }
 };
@@ -697,9 +697,9 @@ struct DACOM_NO_VTABLE DAComponentFactoryBase : public IComponentFactory
         if ((className = _className) == 0)
             className = ClassType::_GetEntriesIn()->interface_name;
     }
-    DACOM_DEFMETHOD(QueryInterface)(const C8 *interface_name, void **instance);
-    DACOM_DEFMETHOD_(U32, AddRef)(void);
-    DACOM_DEFMETHOD_(U32, Release)(void);
+    DEFMETHOD(QueryInterface)(const C8 *interface_name, void **instance);
+    DEFMETHOD_(U32, AddRef)(void);
+    DEFMETHOD_(U32, Release)(void);
 };
 
 template <class ClassType, class DescType>
@@ -743,7 +743,7 @@ struct DAComponentFactory : public DAComponentFactoryBase<ClassType, DescType>
 
     /* IComponentFactory methods */
 
-    DACOM_DEFMETHOD(CreateInstance)(DACOMDESC *descriptor, void **instance);
+    DEFMETHOD(CreateInstance)(DACOMDESC *descriptor, void **instance);
 };
 
 template <class ClassType, class DescType>
