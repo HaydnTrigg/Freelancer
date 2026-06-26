@@ -80,7 +80,7 @@ GENRESULT ReflectionMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE
 		vbuffer_manager->copy_vertex_data( vbmem, fvf, Vertices );
 		VBIterator vbi( vbmem, fvf, Vertices->num_vertices );
 		texgen_sphereMap( context, vbi );
-		render_pipeline->unlock_vertex_buffer( vb );
+		render_pipeline->release_vertex_buffer( vb );
 
 		// set second texture states
 		render_pipeline->set_render_state( D3DRS_LIGHTING, FALSE );
@@ -138,7 +138,7 @@ GENRESULT ReflectionGlossMaterial::apply( void )
 {
 	// render function takes care of this...
 
-	d3d_material.diffuse.a = 0.5f;//####Test
+	d3d_material.Diffuse.a = 0.5f;//####Test
 	return GR_OK;
 }
 
@@ -175,7 +175,7 @@ GENRESULT ReflectionGlossMaterial::render( MaterialContext *context, D3DPRIMITIV
 		vbuffer_manager->copy_vertex_data( vbmem, fvf, Vertices );
 		VBIterator vbi( vbmem, fvf, Vertices->num_vertices );
 		texgen_sphereMap( context, vbi );
-		render_pipeline->unlock_vertex_buffer( vb );
+		render_pipeline->release_vertex_buffer( vb );
 
 		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 		vbuffer_manager->release_vertex_buffer( vb );

@@ -167,27 +167,27 @@ GENRESULT BaseMaterial::init( DACOMDESC *desc )
 
 	Textures.clear();
 
-	d3d_material.ambient.r = 1.0f;
-	d3d_material.ambient.g = 1.0f;
-	d3d_material.ambient.b = 1.0f;
-	d3d_material.ambient.a = 1.0f;
+	d3d_material.Ambient.r = 1.0f;
+	d3d_material.Ambient.g = 1.0f;
+	d3d_material.Ambient.b = 1.0f;
+	d3d_material.Ambient.a = 1.0f;
 
-	d3d_material.diffuse.r = 1.0f;
-	d3d_material.diffuse.g = 1.0f;
-	d3d_material.diffuse.b = 1.0f;
-	d3d_material.diffuse.a = 1.0f;
+	d3d_material.Diffuse.r = 1.0f;
+	d3d_material.Diffuse.g = 1.0f;
+	d3d_material.Diffuse.b = 1.0f;
+	d3d_material.Diffuse.a = 1.0f;
 
-	d3d_material.emissive.r = 0.0f;
-	d3d_material.emissive.g = 0.0f;
-	d3d_material.emissive.b = 0.0f;
-	d3d_material.emissive.a = 0.0f;
+	d3d_material.Emissive.r = 0.0f;
+	d3d_material.Emissive.g = 0.0f;
+	d3d_material.Emissive.b = 0.0f;
+	d3d_material.Emissive.a = 0.0f;
 
-	d3d_material.specular.r = 0.0f;
-	d3d_material.specular.g = 0.0f;
-	d3d_material.specular.b = 0.0f;
-	d3d_material.specular.a = 0.0f;
+	d3d_material.Specular.r = 0.0f;
+	d3d_material.Specular.g = 0.0f;
+	d3d_material.Specular.b = 0.0f;
+	d3d_material.Specular.a = 0.0f;
 	
-	d3d_material.power = 0.0f;
+	d3d_material.Power = 0.0f;
 
 	return GR_OK;
 }
@@ -420,21 +420,21 @@ GENRESULT BaseMaterial::load_from_filesystem( IFileSystem *IFS )
 	// read constants
 	if( SUCCEEDED( read_type<Vector>( IFS, "C0", &color ) ) )
 	{
-		d3d_material.diffuse.r = color.x;
-		d3d_material.diffuse.g = color.y;
-		d3d_material.diffuse.b = color.z;
+		d3d_material.Diffuse.r = color.x;
+		d3d_material.Diffuse.g = color.y;
+		d3d_material.Diffuse.b = color.z;
 
-		d3d_material.ambient.r = color.x;
-		d3d_material.ambient.g = color.y;
-		d3d_material.ambient.b = color.z;
+		d3d_material.Ambient.r = color.x;
+		d3d_material.Ambient.g = color.y;
+		d3d_material.Ambient.b = color.z;
 	}
 
 	if( Type == mtDcDtEcTwo )
 	{
 		if( SUCCEEDED( read_type<Vector>( IFS, "C1", &color ) ) ) {
-			d3d_material.emissive.r = color.x;
-			d3d_material.emissive.g = color.y;
-			d3d_material.emissive.b = color.z;
+			d3d_material.Emissive.r = color.x;
+			d3d_material.Emissive.g = color.y;
+			d3d_material.Emissive.b = color.z;
 		}
 	}
 	else
@@ -442,7 +442,7 @@ GENRESULT BaseMaterial::load_from_filesystem( IFileSystem *IFS )
 		// opacity types
 		if( SUCCEEDED( read_type<float>( IFS, "C1", &color.x ) ) )
 		{
-			d3d_material.diffuse.a = color.x;
+			d3d_material.Diffuse.a = color.x;
 		}
 	}
 
@@ -493,7 +493,7 @@ GENRESULT BaseMaterial::apply( void )
 	render_pipeline->set_render_state( D3DRS_LIGHTING, TRUE );
 	render_pipeline->set_render_state( D3DRS_SPECULARENABLE, FALSE );
 
-	if( d3d_material.diffuse.a < 0.999f || IsUseAlpha() )
+	if( d3d_material.Diffuse.a < 0.999f || IsUseAlpha() )
 	{
 		render_pipeline->set_render_state( D3DRS_ALPHABLENDENABLE, TRUE );
 		render_pipeline->set_render_state( D3DRS_SRCBLEND, D3DBLEND_SRCALPHA );
@@ -551,17 +551,17 @@ GENRESULT BaseMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE Primi
 void BaseMaterial::getLightVector( const MaterialContext *context, Vector &lv )
 {
 		// calc light vector in object world
-	D3DLIGHT7 light;
+	D3DLIGHT8 light;
 	render_pipeline->get_light( 0, &light );
 
-	if ( light.dltType == D3DLIGHT_DIRECTIONAL )
+	if ( light.Type == D3DLIGHT_DIRECTIONAL )
 	{
-		lv.set( light.dvDirection.x, light.dvDirection.y, -light.dvDirection.z );
+		lv.set( light.Direction.x, light.Direction.y, -light.Direction.z );
 		lv = context->object_to_view->inverse_rotate( lv );
 	}
 	else
 	{
-		lv.set( light.dvPosition.x, light.dvPosition.y, -light.dvPosition.z );
+		lv.set( light.Position.x, light.Position.y, -light.Position.z );
 		lv = context->object_to_view->inverse_rotate_translate( lv );
 	}
 	lv.normalize();

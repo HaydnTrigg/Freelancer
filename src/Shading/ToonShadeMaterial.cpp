@@ -402,7 +402,7 @@ GENRESULT ToonShaderMaterial::apply( void )
 	render_pipeline->set_render_state( D3DRS_LIGHTING, FALSE );
 	render_pipeline->set_render_state( D3DRS_SPECULARENABLE, FALSE );
 
-/*	if( d3d_material.diffuse.a < 0.999f )
+/*	if( d3d_material.Diffuse.a < 0.999f )
 	{
 		render_pipeline->set_render_state( D3DRS_ALPHABLENDENABLE, TRUE );
 		render_pipeline->set_render_state( D3DRS_SRCBLEND, D3DBLEND_SRCALPHA );
@@ -474,9 +474,9 @@ GENRESULT ToonShaderMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE
 
 	// calc light vector in object world
 	// #### ToDo Should I need to code each vertext calculation version?
-	D3DLIGHT7 light;
+	D3DLIGHT8 light;
 	render_pipeline->get_light( 0, &light );
-	Vector lv( light.dvPosition.x, light.dvPosition.y, -light.dvPosition.z );
+	Vector lv( light.Position.x, light.Position.y, -light.Position.z );
 	lv = context->object_to_view->inverse_rotate_translate( lv );
 	lv.normalize();
 
@@ -492,7 +492,7 @@ GENRESULT ToonShaderMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE
 		nrmlPtr = (Vector*)( (U32)nrmlPtr + incSize );
 	}
 
-	render_pipeline->unlock_vertex_buffer( vb );
+	render_pipeline->release_vertex_buffer( vb );
 
 	GENRESULT gr = render_pipeline->draw_indexed_primitive_vb(
 			PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );

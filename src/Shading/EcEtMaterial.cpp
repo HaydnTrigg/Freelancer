@@ -69,7 +69,7 @@ protected:	// protected data
 	ITL_TEXTURE_REF_ID		texture_ref_id;
 	ITL_TEXTUREFRAME_IRP	texture_frame;
 	U32						texture_flags;
-	D3DMATERIAL7			d3d_material;
+	D3DMATERIAL8			d3d_material;
 
 	//
 };
@@ -162,27 +162,27 @@ GENRESULT EcEtMaterial::initialize( IDAComponent *system_container )
 	texture_ref_id = ITL_INVALID_REF_ID;
 	texture_flags = 0;
 
-	d3d_material.ambient.r = 1.0f;
-	d3d_material.ambient.g = 1.0f;
-	d3d_material.ambient.b = 1.0f;
-	d3d_material.ambient.a = 1.0f;
+	d3d_material.Ambient.r = 1.0f;
+	d3d_material.Ambient.g = 1.0f;
+	d3d_material.Ambient.b = 1.0f;
+	d3d_material.Ambient.a = 1.0f;
 
-	d3d_material.diffuse.r = 1.0f;
-	d3d_material.diffuse.g = 1.0f;
-	d3d_material.diffuse.b = 1.0f;
-	d3d_material.diffuse.a = 1.0f;
+	d3d_material.Diffuse.r = 1.0f;
+	d3d_material.Diffuse.g = 1.0f;
+	d3d_material.Diffuse.b = 1.0f;
+	d3d_material.Diffuse.a = 1.0f;
 
-	d3d_material.emissive.r = 0.0f;
-	d3d_material.emissive.g = 0.0f;
-	d3d_material.emissive.b = 0.0f;
-	d3d_material.emissive.a = 0.0f;
+	d3d_material.Emissive.r = 0.0f;
+	d3d_material.Emissive.g = 0.0f;
+	d3d_material.Emissive.b = 0.0f;
+	d3d_material.Emissive.a = 0.0f;
 
-	d3d_material.specular.r = 0.0f;
-	d3d_material.specular.g = 0.0f;
-	d3d_material.specular.b = 0.0f;
-	d3d_material.specular.a = 0.0f;
+	d3d_material.Specular.r = 0.0f;
+	d3d_material.Specular.g = 0.0f;
+	d3d_material.Specular.b = 0.0f;
+	d3d_material.Specular.a = 0.0f;
 	
-	d3d_material.power = 0.0f;
+	d3d_material.Power = 0.0f;
 
 	return GR_OK;
 }
@@ -231,12 +231,12 @@ GENRESULT EcEtMaterial::load_from_filesystem( IFileSystem *IFS )
 	// read constants
 	//
 	if( SUCCEEDED( read_type<Vector>( IFS, "C0", &color ) ) ) {
-		d3d_material.emissive.r = color.x;
-		d3d_material.emissive.g = color.y;
-		d3d_material.emissive.b = color.z;
+		d3d_material.Emissive.r = color.x;
+		d3d_material.Emissive.g = color.y;
+		d3d_material.Emissive.b = color.z;
 	}
 	if( SUCCEEDED( read_type<float>( IFS, "C1", &color.x ) ) ) {
-		d3d_material.emissive.a = color.x;
+		d3d_material.Emissive.a = color.x;
 	}
 
 	if( FAILED( read_string( IFS, "T0_name", MAX_PATH, texture_name ) ) ) {
@@ -343,7 +343,7 @@ GENRESULT EcEtMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE Primi
 		
 		vbuffer_manager->copy_vertex_data( vbmem, vertex_format, Vertices );
 		
-		render_pipeline->unlock_vertex_buffer( vb );
+		render_pipeline->release_vertex_buffer( vb );
 
 		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 		
@@ -508,9 +508,9 @@ GENRESULT EcEtMaterial::set_constant( U32 constant_num, U32 num_values, float *v
 
 	ASSERT( num_values >= 3 );
 		
-	d3d_material.diffuse.r = values[0];
-	d3d_material.diffuse.g = values[1];
-	d3d_material.diffuse.b = values[2];
+	d3d_material.Diffuse.r = values[0];
+	d3d_material.Diffuse.g = values[1];
+	d3d_material.Diffuse.b = values[2];
 
 	return GR_OK;
 }
@@ -525,9 +525,9 @@ GENRESULT EcEtMaterial::get_constant( U32 constant_num, U32 max_num_values, floa
 
 	ASSERT( max_num_values >= 3 );
 
-	out_values[0] = d3d_material.diffuse.r;
-	out_values[1] = d3d_material.diffuse.g;
-	out_values[2] = d3d_material.diffuse.b;
+	out_values[0] = d3d_material.Diffuse.r;
+	out_values[1] = d3d_material.Diffuse.g;
+	out_values[2] = d3d_material.Diffuse.b;
 
 	return GR_OK;
 }

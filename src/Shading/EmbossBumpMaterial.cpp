@@ -61,15 +61,15 @@ GENRESULT EmbossBumpMaterial::apply( void )
 void EmbossBumpMaterial::texgen_bumpMap( MaterialContext *context, BaseMaterial::VBIterator &it, float offset )
 {
 	// calc light vector in object world
-	D3DLIGHT7 light;
+	D3DLIGHT8 light;
 	render_pipeline->get_light( 0, &light );
 
 	Vector lp;
 	//#### you know what, This codes doesn't work correctory
 	//     I should use projection matrix instead of this!!
-	if ( light.dltType == D3DLIGHT_DIRECTIONAL )
+	if ( light.Type == D3DLIGHT_DIRECTIONAL )
 	{
-		lp.set( light.dvDirection.x, light.dvDirection.y, -light.dvDirection.z );
+		lp.set( light.Direction.x, light.Direction.y, -light.Direction.z );
 		lp = context->object_to_view->inverse_rotate( lp );
 		lp.normalize();
 		lp *= offset;
@@ -83,7 +83,7 @@ void EmbossBumpMaterial::texgen_bumpMap( MaterialContext *context, BaseMaterial:
 	}
 	else
 	{
-		lp.set( light.dvPosition.x, light.dvPosition.y, -light.dvPosition.z );
+		lp.set( light.Position.x, light.Position.y, -light.Position.z );
 		lp = context->object_to_view->inverse_rotate_translate( lp );
 
 		// calc UV's
@@ -160,7 +160,7 @@ GENRESULT EmbossBumpMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE
 		vbuffer_manager->copy_vertex_data( vbmem, fvf, Vertices );
 		VBIterator vbi( vbmem, fvf, Vertices->num_vertices );
 		texgen_bumpMap( context, vbi, offset );
-		render_pipeline->unlock_vertex_buffer( vb );
+		render_pipeline->release_vertex_buffer( vb );
 		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 		vbuffer_manager->release_vertex_buffer( vb );
 #endif

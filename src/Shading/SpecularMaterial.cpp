@@ -146,7 +146,7 @@ GENRESULT SpecularMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE P
 		vbuffer_manager->copy_vertex_data( vbmem, fvf, Vertices );
 		VBIterator vbi( vbmem, fvf, Vertices->num_vertices );
 		texgen_specularMap( context, vbi, vValue );
-		render_pipeline->unlock_vertex_buffer( vb );
+		render_pipeline->release_vertex_buffer( vb );
 
 		// set second stage texture states
 		render_pipeline->set_texture_stage_state( 1, D3DTSS_ADDRESSU, D3DTADDRESS_CLAMP  );
@@ -174,7 +174,7 @@ GENRESULT SpecularMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE P
 		vbuffer_manager->copy_vertex_data( vbmem, fvf, Vertices );
 		VBIterator vbi( vbmem, fvf, Vertices->num_vertices );
 		texgen_specularMap( context, vbi, vValue );
-		render_pipeline->unlock_vertex_buffer( vb );
+		render_pipeline->release_vertex_buffer( vb );
 
 		// set second texture states
 		render_pipeline->set_render_state( D3DRS_LIGHTING, FALSE );
@@ -234,7 +234,7 @@ GENRESULT SpecularGlossMaterial::apply( void )
 {
 	// render function takes care of this...
 
-	d3d_material.diffuse.a = 0.5f;//####
+	d3d_material.Diffuse.a = 0.5f;//####
 	return GR_OK;
 }
 
@@ -291,7 +291,7 @@ GENRESULT SpecularGlossMaterial::render( MaterialContext *context, D3DPRIMITIVET
 		vbuffer_manager->copy_vertex_data( vbmem, fvf, Vertices );
 		VBIterator vbi( vbmem, fvf, Vertices->num_vertices );
 		texgen_specularMap( context, vbi, vValue );
-		render_pipeline->unlock_vertex_buffer( vb );
+		render_pipeline->release_vertex_buffer( vb );
 
 		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 		vbuffer_manager->release_vertex_buffer( vb );

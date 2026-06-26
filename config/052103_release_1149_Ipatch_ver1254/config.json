@@ -46,10 +46,11 @@
                 "\"/I$(SOURCE_ROOT)/src\"",
                 "\"/I$(SOURCE_ROOT)/src/include\"",
                 "\"/I$(COMPILER_ROOT)/INCLUDE\"",
+                "/DUNKNOWN=void*",
                 "/DDDPF_LUMINANCE=0x00020000l",
                 "/DDDPF_BUMPLUMINANCE=0x00040000l",
                 "/DDDPF_BUMPDUDV=0x00080000l",
-                "/DUNKNOWN=void*"
+                "/DDDLOCK_DISCARDCONTENTS=0x00002000L"
             ]
         },
         "Alchemy.dll": {
@@ -229,10 +230,11 @@
                 "\"/I$(SOURCE_ROOT)/src\"",
                 "\"/I$(SOURCE_ROOT)/src/include\"",
                 "\"/I$(COMPILER_ROOT)/INCLUDE\"",
+                "/DUNKNOWN=void*",
                 "/DDDPF_LUMINANCE=0x00020000l",
                 "/DDDPF_BUMPLUMINANCE=0x00040000l",
                 "/DDDPF_BUMPDUDV=0x00080000l",
-                "/DUNKNOWN=void*"
+                "/DDDLOCK_DISCARDCONTENTS=0x00002000L"
             ]
         },
         "Alchemy.dll": {

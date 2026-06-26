@@ -189,7 +189,7 @@ protected:	// protected data
 	IVertexBufferManager	*vbuffer_manager;
 
 	char									material_name[ IM_MAX_NAME_LEN ];
-	D3DMATERIAL7					d3d_material;
+	D3DMATERIAL8					d3d_material;
 	TexInfoArray					Textures;
 
 };

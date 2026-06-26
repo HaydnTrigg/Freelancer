@@ -9,6 +9,9 @@
 
 #include "Pixel.h"
 #include "dacom.h"
+#include "RPTexture.h"
+
+
 
 struct IFileSystem;
 //
@@ -78,7 +81,7 @@ typedef enum
 // 
 struct ITL_TEXTUREFRAME_IRP
 {
-	U32		rp_texture_id;		// IRenderPipeline texture id.
+	IRP_TEXTUREHANDLE		rp_texture_id;		// IRenderPipeline texture id.
 	float	u0, v0;				// 
 	float	u1, v1;				// 
 };

@@ -288,7 +288,7 @@ GENRESULT StateMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE Prim
 		
 		vbuffer_manager->copy_vertex_data( vbmem, vertex_format, Vertices );
 		
-		render_pipeline->unlock_vertex_buffer( vb );
+		render_pipeline->release_vertex_buffer( vb );
 
 		render_primitive->draw_indexed_primitive_vb( PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 		

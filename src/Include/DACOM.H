@@ -12,21 +12,14 @@
 #define DA_STR(s) #s
 #define DACOM_MAKE_IID(name) DA_XSTR(LIB_MAJOR) "." DA_XSTR(LIB_MINOR) "_" name
 
-// NOTE: the clearing behavior of the new operator is necessary
-// NOTE: for some components, hence let it in there.
+// Interface versioning macro
+#define MAKE_IID(name,ver) name "__" #ver
 
-#define DA_HEAP_DEFINE_NEW_OPERATOR(classname)	\
-	void * operator new( size_t size ) { return ::calloc( size, 1 ); } \
-	void operator delete( void *ptr ) { ::free( ptr ); }
+#ifndef COMAPI
+#define COMAPI __stdcall
+#endif
 
-#define DA_HEAP_DEFINE_NEW_OPERATOR_DECLARE_HACK(declare, classname, _calloc, _free)	\
-	declare void * operator new( size_t size ); \
-	declare void operator delete( void *ptr );
-
-#define DA_HEAP_DEFINE_NEW_OPERATOR_IMPL_HACK(declare, classname, _calloc, _free)	\
-	void * classname::operator new( size_t size ) { return reinterpret_cast<decltype(&::calloc)>(_calloc)( size, 1 ); } \
-	void classname::operator delete( void *ptr ) { reinterpret_cast<decltype(&::free)>(_free)( ptr ); }
-
+#include "da_heap_utility.h"
 #include "FDump.h"
 #include "IDAComponent.h"
 #include "ICOManager.h"
@@ -85,51 +78,3 @@ namespace LogStream
 #ifndef DACOM_LIBRARY_NAME
 #define DACOM_LIBRARY_NAME "DACOM"
 #endif
-
-// Creates and registers an aggregatable component factory for 'interface_name'.
-// Returns the factory pointer (kept alive by the manager) to hand back to
-// UnregisterComponentFactory(); returns NULL on failure.
-template <typename ClassType, typename DescType = AGGDESC>
-IComponentFactory* RegisterComponentFactory(const char* library_name, const char* interface_name, U32 priority)
-{
-	ICOManager* pDACOM = DACOM_Acquire();
-	if (pDACOM == nullptr)
-	{
-		GENERAL_WARNING(TEMPSTR("%s: unable to acquire DACOM to register component '%s'!\n", library_name, interface_name));
-		return nullptr;
-	}
-
-	IComponentFactory* factory = new DAComponentFactory2<ClassType, DescType>(interface_name);
-	if (factory == nullptr)
-	{
-		GENERAL_WARNING(TEMPSTR("%s: unable to create factory for '%s'!\n", library_name, interface_name));
-		return nullptr;
-	}
-
-	if (pDACOM->RegisterComponent(factory, interface_name, priority) != GR_OK)
-	{
-		GENERAL_WARNING(TEMPSTR("%s: unable to register component '%s'!\n", library_name, interface_name));
-		factory->Release();
-		return nullptr;
-	}
-
-	// The manager keeps its own reference; release ours but return the pointer as a handle for UnregisterComponentFactory().
-	factory->Release();
-	return factory;
-}
-
-// Unregisters a factory previously returned by RegisterComponentFactory().
-inline void UnregisterComponentFactory(const char* library_name, IComponentFactory* factory, const char* interface_name)
-{
-	ICOManager* pDACOM = DACOM_Acquire();
-	if (pDACOM == nullptr)
-	{
-		GENERAL_WARNING(TEMPSTR("%s: unable to acquire DACOM to unregister component '%s'!\n", library_name, interface_name));
-		return;
-	}
-
-	if (factory != nullptr)
-	{
-		pDACOM->UnregisterComponent(factory, interface_name);
-	}
-}

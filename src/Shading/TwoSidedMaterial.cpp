@@ -69,7 +69,7 @@ GENRESULT TwoSidedMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE P
 		*nrmlPtr = nrmlPtr->negative();
 		nrmlPtr = (Vector*)( (U32)nrmlPtr + dataSize );
 	}
-	render_pipeline->unlock_vertex_buffer( vb );
+	render_pipeline->release_vertex_buffer( vb );
 
 	// change cull mode
 	DWORD culMode;

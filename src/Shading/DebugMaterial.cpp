@@ -160,27 +160,27 @@ GENRESULT DebugMaterial::initialize( IDAComponent *system_container )
 	texture_ref_id = ITL_INVALID_REF_ID;
 	texture_flags = 0;
 
-	d3d_material.ambient.r = 1.0f;
-	d3d_material.ambient.g = 1.0f;
-	d3d_material.ambient.b = 1.0f;
-	d3d_material.ambient.a = 1.0f;
+	d3d_material.Ambient.r = 1.0f;
+	d3d_material.Ambient.g = 1.0f;
+	d3d_material.Ambient.b = 1.0f;
+	d3d_material.Ambient.a = 1.0f;
 
-	d3d_material.diffuse.r = 1.0f;
-	d3d_material.diffuse.g = 1.0f;
-	d3d_material.diffuse.b = 1.0f;
-	d3d_material.diffuse.a = 1.0f;
+	d3d_material.Diffuse.r = 1.0f;
+	d3d_material.Diffuse.g = 1.0f;
+	d3d_material.Diffuse.b = 1.0f;
+	d3d_material.Diffuse.a = 1.0f;
 
-	d3d_material.emissive.r = 0.0f;
-	d3d_material.emissive.g = 0.0f;
-	d3d_material.emissive.b = 0.0f;
-	d3d_material.emissive.a = 0.0f;
+	d3d_material.Emissive.r = 0.0f;
+	d3d_material.Emissive.g = 0.0f;
+	d3d_material.Emissive.b = 0.0f;
+	d3d_material.Emissive.a = 0.0f;
 
-	d3d_material.specular.r = 0.0f;
-	d3d_material.specular.g = 0.0f;
-	d3d_material.specular.b = 0.0f;
-	d3d_material.specular.a = 0.0f;
+	d3d_material.Specular.r = 0.0f;
+	d3d_material.Specular.g = 0.0f;
+	d3d_material.Specular.b = 0.0f;
+	d3d_material.Specular.a = 0.0f;
 	
-	d3d_material.power = 0.0f;
+	d3d_material.Power = 0.0f;
 
 	// Create a debugging cube
 	//
@@ -287,17 +287,17 @@ GENRESULT DebugMaterial::load_from_filesystem( IFileSystem *IFS )
 	Vector color;
 
 	if( SUCCEEDED( read_type<Vector>( IFS, "C0", &color ) ) ) {
-		d3d_material.diffuse.r = color.x;
-		d3d_material.diffuse.g = color.y;
-		d3d_material.diffuse.b = color.z;
+		d3d_material.Diffuse.r = color.x;
+		d3d_material.Diffuse.g = color.y;
+		d3d_material.Diffuse.b = color.z;
 
-		d3d_material.ambient.r = color.x;
-		d3d_material.ambient.g = color.y;
-		d3d_material.ambient.b = color.z;
+		d3d_material.Ambient.r = color.x;
+		d3d_material.Ambient.g = color.y;
+		d3d_material.Ambient.b = color.z;
 	}
 
 	if( SUCCEEDED( read_type<float>( IFS, "C1", &color.x ) ) ) {
-		d3d_material.diffuse.a = color.x;
+		d3d_material.Diffuse.a = color.x;
 	}
 
 	if( FAILED( read_string( IFS, "T0_name", MAX_PATH, texture_name ) ) ) {
@@ -393,7 +393,7 @@ GENRESULT DebugMaterial::apply( void )
 //	render_primitive->set_render_state( D3DRS_CULLMODE, D3DCULL_CW );
 	render_primitive->set_render_state( D3DRS_LIGHTING, TRUE );
 
-	if( d3d_material.diffuse.a < 0.999f ) {
+	if( d3d_material.Diffuse.a < 0.999f ) {
 		render_primitive->set_render_state( D3DRS_ALPHABLENDENABLE, TRUE );
 		render_primitive->set_render_state( D3DRS_SRCBLEND, D3DBLEND_SRCALPHA );
 		render_primitive->set_render_state( D3DRS_DESTBLEND, D3DBLEND_INVSRCALPHA );
@@ -453,7 +453,7 @@ GENRESULT DebugMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE Prim
 		
 		vbuffer_manager->copy_vertex_data( vbmem, vertex_format, Vertices );
 		
-		render_pipeline->unlock_vertex_buffer( vb );
+		render_pipeline->release_vertex_buffer( vb );
 
 		render_primitive->draw_indexed_primitive_vb( PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 		
