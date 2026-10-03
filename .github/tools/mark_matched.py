@@ -15,6 +15,9 @@ TARGET_SOURCES = [
     "soundstreamer.dll.cpp",
     "system.dll.cpp",
     "x86math.dll.cpp",
+    "flserver.exe.cpp",
+    "shading.dll.cpp",
+    "ximage.dll.cpp",
 ]
 
 _OPTIONAL_ZERO = (
