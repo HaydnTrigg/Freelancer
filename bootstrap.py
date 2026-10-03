@@ -394,8 +394,8 @@ def write_ninja(config, objects):
             else:
                 rule, flags_var, flags_str = "compile_cxx", "cxxflags", " ".join(get_flags(flags_key, cxx_dict))
             lines.append(f"build {obj}: {rule} {to_forward_path(SOURCE_ROOT + '/' + src)}\n")
-            if compiler:
-                compiler_var = "cc" if rule == "compile_c" else "cxx"
+            compiler_var = "cc" if rule == "compile_c" else "cxx"
+            if compiler and compiler != (cc if rule == "compile_c" else cxx):
                 lines.append(f"  {compiler_var} = {compiler}\n")
             lines.append(f"  {flags_var} = {flags_str}\n\n")
 
