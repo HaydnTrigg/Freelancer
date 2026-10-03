@@ -360,32 +360,19 @@ GENRESULT	DcDtEcEtMaterial::apply(void)
 
 GENRESULT DcDtEcEtMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE PrimitiveType, VertexBufferDesc *Vertices, U32 StartVertex, U32 NumVertices, U16 *FaceIndices, U32 NumFaceIndices, U32 im_rf_flags ) 
 {
-	IRP_VERTEXBUFFERHANDLE vb;
-	void *vbmem;
-	U32 vertex_format;
-	U32 num_verts;
+	VertexBufferAcquire acquire;
 
 	if( context->vertex_buffer != IRP_INVALID_VB_HANDLE ) {
 		return render_pipeline->draw_indexed_primitive_vb( PrimitiveType, context->vertex_buffer, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 	}
 
-	if( SUCCEEDED( vbuffer_manager->acquire_vertex_buffer( Vertices->vertex_format, 
-														   Vertices->num_vertices, 
-														   0, 
-														   DDLOCK_DISCARDCONTENTS|DDLOCK_WRITEONLY,
-														   0,
-														   &vb,
-														   &vbmem,
-														   &vertex_format,
-														   &num_verts ) ) ) {
+	if( SUCCEEDED( vbuffer_manager->acquire_vertex_buffer( (D3DFORMAT)Vertices->vertex_format, Vertices->num_vertices, &acquire ) ) ) {
 		
-		vbuffer_manager->copy_vertex_data( vbmem, vertex_format, Vertices );
+		vbuffer_manager->copy_vertex_data( acquire.lockptr, acquire.vertex_format, Vertices, 0, Vertices->num_vertices );
 		
-		render_pipeline->release_vertex_buffer( vb );
+		vbuffer_manager->release_vertex_buffer( &acquire );
 
-		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
-		
-		vbuffer_manager->release_vertex_buffer( vb );
+		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, acquire.vertex_buffer, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 	}
 
 	return GR_OK;

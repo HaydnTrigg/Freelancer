@@ -132,11 +132,17 @@
     "imeui.dll": {
         "progress_category": "imeui.dll",
         "cflags": "imeui.dll",
+        "compiler": "build/msvc6.5pp/Bin/CL.EXE",
         "idb": "idb/imeui.dll.i64",
         "idapro": "config/052103_release_1149_Ipatch_ver1254/splits/imeui.dll.json",
         "delink": "imeui.dll",
         "objects": {
-            "src/imeui.dll.cpp": "imeui.dll.obj"
+            "src/imeui.dll.cpp": "imeui.dll.obj",
+            "src/ImeUi/crt.cpp": {
+                "target": "crt.obj",
+                "cflags": "imeui.dll.crt",
+                "compiler": "build/msvc6.0/BIN/CL.EXE"
+            }
         }
     },
     "luaprofile.dll": {
@@ -272,6 +278,7 @@
     "ximage.dll": {
         "progress_category": "ximage.dll",
         "cflags": "ximage.dll",
+        "compiler": "build/msvc6.5pp/Bin/CL.EXE",
         "idb": "idb/ximage.dll.i64",
         "idapro": "config/052103_release_1149_Ipatch_ver1254/splits/ximage.dll.json",
         "delink": "ximage.dll",

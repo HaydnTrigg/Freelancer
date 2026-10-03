@@ -1,16 +1,16 @@
 {
   "ximage.dll.obj": {
-    "sub_6F81000": {
+    "?CreateTextures@BigImage@@AAEHPAUIImageSource@@PAVPixelFormatID@@@Z": {
       "address": 116920320,
       "size": 371,
       "scope": "static"
     },
-    "sub_6F81180": {
+    "?CreateTextures@BigImage@@AAEHPAVPixelFormatID@@0PAEHHH@Z": {
       "address": 116920704,
       "size": 2177,
       "scope": "static"
     },
-    "sub_6F81A10": {
+    "?NextPowerOfTwo@@YAHH@Z": {
       "address": 116922896,
       "size": 44,
       "scope": "static"
@@ -20,107 +20,107 @@
       "size": 34,
       "scope": "static"
     },
-    "sub_6F81A70": {
+    "??0PixelFormatID@@QAE@ABV0@@Z": {
       "address": 116922992,
       "size": 13,
       "scope": "static"
     },
-    "sub_6F81A80": {
+    "?UpdateTextures@BigImage@@UAG?AW4GENRESULT@@PAEPAVPixelFormatID@@KKH@Z": {
       "address": 116923008,
       "size": 850,
       "scope": "static"
     },
-    "sub_6F81DE0": {
+    "?Reserved@BigImage@@UAG?AW4GENRESULT@@PAX@Z": {
       "address": 116923872,
       "size": 8,
       "scope": "static"
     },
-    "sub_6F81DF0": {
+    "?CalcUVExtents@BigImage@@AAEXABUtagRECT@@@Z": {
       "address": 116923888,
       "size": 618,
       "scope": "static"
     },
-    "sub_6F82060": {
+    "?RenderRects@BigImage@@UAGXPAUtagRECT@@0@Z": {
       "address": 116924512,
       "size": 615,
       "scope": "static"
     },
-    "sub_6F822D0": {
+    "?RECT_Normalize@@YAHPAUtagRECT@@@Z": {
       "address": 116925136,
       "size": 67,
       "scope": "static"
     },
-    "Register_BigImageFactory": {
+    "?bigimage_startup@@YAXXZ": {
       "address": 116925216,
       "size": 76,
       "scope": "static"
     },
-    "sub_6F82370": {
+    "?QueryInterface@?$DAComponentFactoryBase@U?$DAComponent@VBigImage@@@@UBIGIMAGEDESC@@@@UAG?AW4GENRESULT@@PBDPAPAX@Z": {
       "address": 116925296,
       "size": 59,
       "scope": "static"
     },
-    "sub_6F823B0": {
+    "?AddRef@?$DAComponentFactoryBase@U?$DAComponent@VBigImage@@@@UBIGIMAGEDESC@@@@UAGKXZ": {
       "address": 116925360,
       "size": 16,
       "scope": "static"
     },
-    "sub_6F823C0": {
+    "?Release@?$DAComponentFactoryBase@U?$DAComponent@VBigImage@@@@UBIGIMAGEDESC@@@@UAGKXZ": {
       "address": 116925376,
       "size": 43,
       "scope": "static"
     },
-    "sub_6F823F0": {
+    "?CreateInstance@?$DAComponentFactory@U?$DAComponent@VBigImage@@@@UBIGIMAGEDESC@@@@UAG?AW4GENRESULT@@PAUDACOMDESC@@PAPAX@Z": {
       "address": 116925424,
       "size": 580,
       "scope": "static"
     },
-    "nullsub_1": {
+    "?RenderSquare@BigImage@@UAGXPAUtagRECT@@PAVVector@@@Z": {
       "address": 116926016,
       "size": 3,
       "scope": "static"
     },
-    "sub_6F82650": {
+    "?GetDimensions@BigImage@@UBGXAAK0@Z": {
       "address": 116926032,
       "size": 25,
       "scope": "static"
     },
-    "sub_6F82670": {
+    "?SetAlpha@BigImage@@UAGXM@Z": {
       "address": 116926064,
       "size": 25,
       "scope": "static"
     },
-    "sub_6F82690": {
+    "?SetColor@BigImage@@UAGXPAVVector@@@Z": {
       "address": 116926096,
       "size": 87,
       "scope": "static"
     },
-    "sub_6F826F0": {
+    "?GetNumTextures@BigImage@@UAGKXZ": {
       "address": 116926192,
       "size": 10,
       "scope": "static"
     },
-    "sub_6F82700": {
+    "?GetTexture@BigImage@@UAG?AW4GENRESULT@@HPAKPAUtagRECT@@@Z": {
       "address": 116926208,
       "size": 63,
       "scope": "static"
     },
-    "sub_6F82740": {
+    "?free@?$COMPTR@UIRenderPipeline8B@@@@QAEXXZ": {
       "address": 116926272,
       "size": 23,
       "scope": "static"
     },
-    "sub_6F82760": {
+    "?QueryInterface@?$DAComponent@VBigImage@@@@UAG?AW4GENRESULT@@PBDPAPAX@Z": {
       "address": 116926304,
       "size": 176,
       "scope": "static"
     },
-    "sub_6F82810": {
+    "?AddRef@?$DAComponent@VBigImage@@@@UAGKXZ": {
       "address": 116926480,
       "size": 16,
       "scope": "static"
     },
-    "sub_6F82820": {
+    "?Release@?$DAComponent@VBigImage@@@@UAGKXZ": {
       "address": 116926496,
       "size": 172,
       "scope": "static"
@@ -130,17 +130,17 @@
       "size": 20,
       "scope": "static"
     },
-    "sub_6F828F0": {
+    "?get_pf_to_d3d_table@@YAPBW4_D3DFORMAT@@XZ": {
       "address": 116926704,
       "size": 6,
       "scope": "static"
     },
-    "sub_6F82900": {
+    "?d3d_to_pf@@YA?AW4PFenum@@W4_D3DFORMAT@@@Z": {
       "address": 116926720,
       "size": 27,
       "scope": "static"
     },
-    "sub_6F82920": {
+    "?pf_to_pixel_format@@YAPBUPixelFormatDesc@@W4PFenum@@@Z": {
       "address": 116926752,
       "size": 29,
       "scope": "static"
@@ -150,7 +150,7 @@
       "size": 6,
       "scope": "static"
     },
-    "__alloca_probe": {
+    "__chkstk": {
       "address": 116926800,
       "size": 47,
       "scope": "static"
@@ -160,12 +160,12 @@
       "size": 6,
       "scope": "static"
     },
-    "_purecall": {
+    "__purecall": {
       "address": 116926854,
       "size": 6,
       "scope": "static"
     },
-    "_ftol": {
+    "__ftol": {
       "address": 116926860,
       "size": 6,
       "scope": "static"
@@ -175,12 +175,12 @@
       "size": 171,
       "scope": "static"
     },
-    "DllEntryPoint": {
+    "__DllMainCRTStartup@12": {
       "address": 116927037,
       "size": 157,
       "scope": "global"
     },
-    "_initterm": {
+    "__initterm": {
       "address": 116927194,
       "size": 6,
       "scope": "static"

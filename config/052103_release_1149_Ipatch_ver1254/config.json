@@ -130,6 +130,15 @@
         "imeui.dll": {
             "base": "decomp",
             "flags": [
+                "/GX",
+                "/D_DLL"
+            ]
+        },
+        "imeui.dll.crt": {
+            "base": "decomp",
+            "flags": [
+                "/O1",
+                "/d1Binl",
                 "/D_DLL"
             ]
         },
@@ -215,6 +224,7 @@
         "ximage.dll": {
             "base": "decomp",
             "flags": [
+                "/G6",
                 "/D_DLL"
             ]
         }
@@ -314,6 +324,15 @@
         "imeui.dll": {
             "base": "decomp",
             "flags": [
+                "/GX",
+                "/D_DLL"
+            ]
+        },
+        "imeui.dll.crt": {
+            "base": "decomp",
+            "flags": [
+                "/O1",
+                "/d1Binl",
                 "/D_DLL"
             ]
         },
@@ -399,6 +418,7 @@
         "ximage.dll": {
             "base": "decomp",
             "flags": [
+                "/G6",
                 "/D_DLL"
             ]
         }

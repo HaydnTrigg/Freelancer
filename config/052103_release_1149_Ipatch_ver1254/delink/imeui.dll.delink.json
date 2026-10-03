@@ -57,7 +57,7 @@
     {
       "start": 108072960,
       "end": 108073070,
-      "name": "sub_6711000",
+      "name": "?HasImeKeyboardLayout@@YA_NXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -67,7 +67,7 @@
     {
       "start": 108073072,
       "end": 108073077,
-      "name": "sub_6711070",
+      "name": "_$E5",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -77,7 +77,7 @@
     {
       "start": 108073088,
       "end": 108073118,
-      "name": "sub_6711080",
+      "name": "_$E4",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -87,7 +87,7 @@
     {
       "start": 108073120,
       "end": 108073130,
-      "name": "sub_67110A0",
+      "name": "?SetColor@CSymbolFont@@UAEXK@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -97,7 +97,7 @@
     {
       "start": 108073136,
       "end": 108073139,
-      "name": "nullsub_1",
+      "name": "?SetPosition@CSymbolFont@@UAEXHH@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -107,7 +107,7 @@
     {
       "start": 108073152,
       "end": 108073175,
-      "name": "sub_67110C0",
+      "name": "?GetTextExtent@CSymbolFont@@UAEXPBGPAK1@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -117,7 +117,7 @@
     {
       "start": 108073184,
       "end": 108073217,
-      "name": "sub_67110E0",
+      "name": "?DrawTextW@CSymbolFont@@UAEXPBG@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -137,7 +137,7 @@
     {
       "start": 108073248,
       "end": 108073289,
-      "name": "sub_6711120",
+      "name": "?DrawRectCallback@@YAXHHHHK@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -147,7 +147,7 @@
     {
       "start": 108073296,
       "end": 108073334,
-      "name": "sub_6711150",
+      "name": "?DrawFansCallback@@YAXPBU_IMEUI_VERTEX@@I@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -157,7 +157,7 @@
     {
       "start": 108073344,
       "end": 108073371,
-      "name": "sub_6711180",
+      "name": "?OnCharCallback@@YAXG@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -167,7 +167,7 @@
     {
       "start": 108073376,
       "end": 108073397,
-      "name": "sub_67111A0",
+      "name": "?OnKeyDownCallback@@YAXI@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -386,7 +386,7 @@
     },
     {
       "start": 108074768,
-      "end": 108074940,
+      "end": 108074956,
       "name": "?WndProc@IMEFocus@@QAE_NPAUHWND__@@IIJPAH@Z",
       "thunk": false,
       "lib": false,
@@ -407,7 +407,7 @@
     {
       "start": 108075520,
       "end": 108075597,
-      "name": "sub_6711A00",
+      "name": "??1?$list@PAUIMEInputBox@@V?$allocator@PAUIMEInputBox@@@std@@@std@@QAE@XZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -417,7 +417,7 @@
     {
       "start": 108075600,
       "end": 108075615,
-      "name": "sub_6711A50",
+      "name": "??Eiterator@?$list@PAUIMEInputBox@@V?$allocator@PAUIMEInputBox@@@std@@@std@@QAE?AV012@H@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -577,7 +577,7 @@
     {
       "start": 108076208,
       "end": 108076295,
-      "name": "sub_6711CB0",
+      "name": "??_ECInputBox@@UAEPAXI@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -607,7 +607,7 @@
     {
       "start": 108076656,
       "end": 108076743,
-      "name": "sub_6711E70",
+      "name": "??_EIMEInputBox@@UAEPAXI@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -657,7 +657,7 @@
     {
       "start": 108077200,
       "end": 108077284,
-      "name": "sub_6712090",
+      "name": "??_EIMEFocus@@UAEPAXI@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -667,7 +667,7 @@
     {
       "start": 108077296,
       "end": 108077529,
-      "name": "sub_67120F0",
+      "name": "?GetTextExtentPoint32_W@@YAHPAUHDC__@@PBGHPAUtagSIZE@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -677,7 +677,7 @@
     {
       "start": 108077536,
       "end": 108077725,
-      "name": "sub_67121E0",
+      "name": "?StrToDword@@YAKPBGPAPAGH@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -687,7 +687,7 @@
     {
       "start": 108077728,
       "end": 108077837,
-      "name": "sub_67122A0",
+      "name": "?LoadResString@@YAPBGPAUHINSTANCE__@@I@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -697,7 +697,7 @@
     {
       "start": 108077840,
       "end": 108077948,
-      "name": "sub_6712310",
+      "name": "?HideLanguageBar@@YAXXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -707,7 +707,7 @@
     {
       "start": 108077952,
       "end": 108078027,
-      "name": "sub_6712380",
+      "name": "?RestoreLanguageBar@@YAXXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -717,7 +717,7 @@
     {
       "start": 108078032,
       "end": 108078084,
-      "name": "sub_67123D0",
+      "name": "??0CInputBoxFont@@QAE@PAUIMEInputBox@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -727,7 +727,7 @@
     {
       "start": 108078096,
       "end": 108078133,
-      "name": "sub_6712410",
+      "name": "?DrawTextW@CInputBoxFont@@UAEXPBG@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -737,7 +737,7 @@
     {
       "start": 108078144,
       "end": 108078199,
-      "name": "sub_6712440",
+      "name": "??1CInputBoxFont@@QAE@XZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -747,7 +747,7 @@
     {
       "start": 108078208,
       "end": 108078287,
-      "name": "sub_6712480",
+      "name": "?Update@CInputBoxFont@@QAEXXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -757,7 +757,7 @@
     {
       "start": 108078288,
       "end": 108078338,
-      "name": "sub_67124D0",
+      "name": "?SetLogFont@CInputBoxFont@@QAEXPBUtagLOGFONTA@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -767,7 +767,7 @@
     {
       "start": 108078352,
       "end": 108078375,
-      "name": "sub_6712510",
+      "name": "?SetHeight@CInputBoxFont@@UAEXI@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -777,7 +777,7 @@
     {
       "start": 108078384,
       "end": 108078394,
-      "name": "sub_6712530",
+      "name": "?SetColor@CInputBoxFont@@UAEXK@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -787,7 +787,7 @@
     {
       "start": 108078400,
       "end": 108078417,
-      "name": "sub_6712540",
+      "name": "?SetPosition@CInputBoxFont@@UAEXHH@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -797,7 +797,7 @@
     {
       "start": 108078432,
       "end": 108078548,
-      "name": "sub_6712560",
+      "name": "?GetTextExtent@CInputBoxFont@@UAEXPBGPAK1@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -936,7 +936,7 @@
     },
     {
       "start": 108079216,
-      "end": 108079366,
+      "end": 108079439,
       "name": "?HandleKey@CInputBox@@UAE_NI@Z",
       "thunk": false,
       "lib": false,
@@ -1147,7 +1147,7 @@
     {
       "start": 108080976,
       "end": 108080981,
-      "name": "sub_6712F50",
+      "name": "_$E8",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -1157,7 +1157,7 @@
     {
       "start": 108080992,
       "end": 108081003,
-      "name": "sub_6712F60",
+      "name": "_$E7",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1166,8 +1166,8 @@
     },
     {
       "start": 108081008,
-      "end": 108083520,
-      "name": "sub_6712F70",
+      "end": 108083540,
+      "name": "?ImeUi_RenderUI@@YAX_N0@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1177,7 +1177,7 @@
     {
       "start": 108083552,
       "end": 108083601,
-      "name": "sub_6713960",
+      "name": "?DrawCaret@@YAXKKK@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1186,8 +1186,8 @@
     },
     {
       "start": 108083616,
-      "end": 108085625,
-      "name": "sub_67139A0",
+      "end": 108085860,
+      "name": "?ImeUi_ProcessMessage@@YAJPAUHWND__@@IIJPA_N@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1197,7 +1197,7 @@
     {
       "start": 108085872,
       "end": 108085969,
-      "name": "sub_6714270",
+      "name": "?ComposeCandidateLine@@YAXPAGHPBG@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1207,7 +1207,7 @@
     {
       "start": 108085984,
       "end": 108086103,
-      "name": "sub_67142E0",
+      "name": "?SendControlKeys@@YAXII@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1217,7 +1217,7 @@
     {
       "start": 108086112,
       "end": 108086349,
-      "name": "sub_6714360",
+      "name": "?CancelCompString@@YAXPAUHWND__@@_NH@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1227,7 +1227,7 @@
     {
       "start": 108086352,
       "end": 108086381,
-      "name": "sub_6714450",
+      "name": "?MoveCaretToEndOfCompString@@YAXXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1237,7 +1237,7 @@
     {
       "start": 108086384,
       "end": 108086423,
-      "name": "sub_6714470",
+      "name": "?InitCompStringData@@YAXXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1247,7 +1247,7 @@
     {
       "start": 108086432,
       "end": 108086461,
-      "name": "sub_67144A0",
+      "name": "?ImeUi_SetCaretPosition@@YAXII@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1257,7 +1257,7 @@
     {
       "start": 108086464,
       "end": 108086564,
-      "name": "sub_67144C0",
+      "name": "?ImeUi_SetCompStringAppearance@@YAXPAVCImeUiFont_Base@@KPBUtagRECT@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1267,7 +1267,7 @@
     {
       "start": 108086576,
       "end": 108086599,
-      "name": "sub_6714530",
+      "name": "?ImeUi_GetState@@YAKXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1277,7 +1277,7 @@
     {
       "start": 108086608,
       "end": 108086691,
-      "name": "sub_6714550",
+      "name": "?ImeUi_EnableIme@@YAX_N@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1287,7 +1287,7 @@
     {
       "start": 108086704,
       "end": 108087300,
-      "name": "sub_67145B0",
+      "name": "?ImeUi_Initialize@@YA_NPAUHWND__@@_N@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1297,7 +1297,7 @@
     {
       "start": 108087312,
       "end": 108087463,
-      "name": "sub_6714810",
+      "name": "?AW_SendCompString@@YAXXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1307,7 +1307,7 @@
     {
       "start": 108087472,
       "end": 108087765,
-      "name": "sub_67148B0",
+      "name": "?AW_GetCandidateList@@YAKKKPAPAUtagCANDIDATELIST@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1317,7 +1317,7 @@
     {
       "start": 108087776,
       "end": 108088078,
-      "name": "sub_67149E0",
+      "name": "?AW_ImmGetCompositionString@@YGJKKPAXK@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1327,7 +1327,7 @@
     {
       "start": 108088080,
       "end": 108088183,
-      "name": "sub_6714B10",
+      "name": "?SendCompString@@YAXXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1337,7 +1337,7 @@
     {
       "start": 108088192,
       "end": 108088257,
-      "name": "sub_6714B80",
+      "name": "?GetCandidateList@@YAKKKPAPAUtagCANDIDATELIST@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1347,7 +1347,7 @@
     {
       "start": 108088272,
       "end": 108088857,
-      "name": "sub_6714BD0",
+      "name": "?GetImeId@@YAKI@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1357,7 +1357,7 @@
     {
       "start": 108088864,
       "end": 108089946,
-      "name": "sub_6714E20",
+      "name": "?GetReadingString@@YAXPAUHWND__@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1367,7 +1367,7 @@
     {
       "start": 108089952,
       "end": 108090086,
-      "name": "sub_6715260",
+      "name": "?ImeUi_IgnoreHotKey@@YA_NPBUtagMSG@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1377,7 +1377,7 @@
     {
       "start": 108090096,
       "end": 108090244,
-      "name": "sub_67152F0",
+      "name": "?ImeUi_FinalizeString@@YAX_N@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1387,7 +1387,7 @@
     {
       "start": 108090256,
       "end": 108090313,
-      "name": "sub_6715390",
+      "name": "?SetSupportLevel@@YAXK@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1397,7 +1397,7 @@
     {
       "start": 108090320,
       "end": 108090420,
-      "name": "sub_67153D0",
+      "name": "?SetCompStringColor@@YAXXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1407,7 +1407,7 @@
     {
       "start": 108090432,
       "end": 108090460,
-      "name": "sub_6715440",
+      "name": "?ImeUi_SetSupportLevel@@YAXK@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1417,7 +1417,7 @@
     {
       "start": 108090464,
       "end": 108090547,
-      "name": "sub_6715460",
+      "name": "?ImeUi_SetAppearance@@YAXPBU_IMEUI_APPEARANCE@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1427,7 +1427,7 @@
     {
       "start": 108090560,
       "end": 108090776,
-      "name": "sub_67154C0",
+      "name": "?CheckToggleState@@YAXXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1437,7 +1437,7 @@
     {
       "start": 108090784,
       "end": 108090803,
-      "name": "sub_67155A0",
+      "name": "?ImeUi_SetInsertMode@@YAX_N@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1447,7 +1447,7 @@
     {
       "start": 108090816,
       "end": 108090844,
-      "name": "sub_67155C0",
+      "name": "?ImeUi_GetCaretStatus@@YA_NXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1457,7 +1457,7 @@
     {
       "start": 108090848,
       "end": 108090877,
-      "name": "sub_67155E0",
+      "name": "?ImeUi_SetScreenDimension@@YAXII@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1467,7 +1467,7 @@
     {
       "start": 108090880,
       "end": 108092032,
-      "name": "sub_6715600",
+      "name": "?DrawImeIndicator@@YAXXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1477,7 +1477,7 @@
     {
       "start": 108092064,
       "end": 108092355,
-      "name": "sub_6715AA0",
+      "name": "?GetReadingWindowOrientation@@YAXK@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1487,7 +1487,7 @@
     {
       "start": 108092368,
       "end": 108092705,
-      "name": "sub_6715BD0",
+      "name": "?ImeUi_ToggleLanguageBar@@YAXH@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1497,7 +1497,7 @@
     {
       "start": 108092720,
       "end": 108092826,
-      "name": "sub_6715D30",
+      "name": "?SetImeApi@@YAXXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1507,7 +1507,7 @@
     {
       "start": 108092832,
       "end": 108093106,
-      "name": "sub_6715DA0",
+      "name": "?CheckInputLocale@@YAXXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1517,7 +1517,7 @@
     {
       "start": 108093120,
       "end": 108093266,
-      "name": "sub_6715EC0",
+      "name": "?_strtoul@@YAKPBDPAPAGH@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1527,7 +1527,7 @@
     {
       "start": 108093280,
       "end": 108093290,
-      "name": "sub_6715F60",
+      "name": "?ImeUi_SetWindow@@YAXPAUHWND__@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1537,7 +1537,7 @@
     {
       "start": 108093296,
       "end": 108093333,
-      "name": "sub_6715F70",
+      "name": "_user32_IsWindowUnicode_Thunk@0",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1547,7 +1547,7 @@
     {
       "start": 108093333,
       "end": 108093370,
-      "name": "sub_6715F95",
+      "name": "_kernel32_LoadLibraryW_Thunk@0",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1557,7 +1557,7 @@
     {
       "start": 108093370,
       "end": 108093407,
-      "name": "sub_6715FBA",
+      "name": "_kernel32_lstrcpynW_Thunk@0",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1567,7 +1567,7 @@
     {
       "start": 108093407,
       "end": 108093444,
-      "name": "sub_6715FDF",
+      "name": "_kernel32_WideCharToMultiByte_Thunk@0",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1577,7 +1577,7 @@
     {
       "start": 108093444,
       "end": 108093481,
-      "name": "sub_6716004",
+      "name": "_gdi32_GetTextExtentPoint32W_Thunk@0",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1587,7 +1587,7 @@
     {
       "start": 108093481,
       "end": 108093518,
-      "name": "sub_6716029",
+      "name": "_kernel32_GetVersionExW_Thunk@0",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1597,7 +1597,7 @@
     {
       "start": 108093518,
       "end": 108093555,
-      "name": "sub_671604E",
+      "name": "_user32_wsprintfW_Thunk@0",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1607,7 +1607,7 @@
     {
       "start": 108093555,
       "end": 108093592,
-      "name": "sub_6716073",
+      "name": "_user32_LoadStringW_Thunk@0",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1617,7 +1617,7 @@
     {
       "start": 108093592,
       "end": 108093629,
-      "name": "sub_6716098",
+      "name": "_kernel32_lstrlenW_Thunk@0",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1627,7 +1627,7 @@
     {
       "start": 108093629,
       "end": 108093666,
-      "name": "sub_67160BD",
+      "name": "_kernel32_GetStringTypeExW_Thunk@0",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1637,7 +1637,7 @@
     {
       "start": 108093666,
       "end": 108093703,
-      "name": "sub_67160E2",
+      "name": "_kernel32_FormatMessageW_Thunk@0",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1647,7 +1647,7 @@
     {
       "start": 108093703,
       "end": 108093740,
-      "name": "sub_6716107",
+      "name": "_kernel32_MultiByteToWideChar_Thunk@0",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1657,7 +1657,7 @@
     {
       "start": 108093740,
       "end": 108093777,
-      "name": "sub_671612C",
+      "name": "_kernel32_lstrcpyW_Thunk@0",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1667,7 +1667,7 @@
     {
       "start": 108093777,
       "end": 108093814,
-      "name": "sub_6716151",
+      "name": "_kernel32_lstrcatW_Thunk@0",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1677,7 +1677,7 @@
     {
       "start": 108093814,
       "end": 108093851,
-      "name": "sub_6716176",
+      "name": "_kernel32_GetProcAddress_Thunk@0",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1687,7 +1687,7 @@
     {
       "start": 108093851,
       "end": 108093888,
-      "name": "sub_671619B",
+      "name": "_user32_SendMessageW_Thunk@0",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1697,7 +1697,7 @@
     {
       "start": 108093888,
       "end": 108094013,
-      "name": "sub_67161C0",
+      "name": "_GetOrdinal@20",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1707,7 +1707,7 @@
     {
       "start": 108094013,
       "end": 108094071,
-      "name": "sub_671623D",
+      "name": "_ImageEntryToDataC@12",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1717,7 +1717,7 @@
     {
       "start": 108094071,
       "end": 108094106,
-      "name": "sub_6716277",
+      "name": "_strcmpiC@8",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1727,7 +1727,7 @@
     {
       "start": 108094106,
       "end": 108094169,
-      "name": "sub_671629A",
+      "name": "_strncpyC@12",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1737,7 +1737,7 @@
     {
       "start": 108094169,
       "end": 108094269,
-      "name": "sub_67162D9",
+      "name": "_GetProcAddressInternal@8",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1747,7 +1747,7 @@
     {
       "start": 108094269,
       "end": 108094424,
-      "name": "sub_671633D",
+      "name": "_driveandpathC@12",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1757,7 +1757,7 @@
     {
       "start": 108094424,
       "end": 108095131,
-      "name": "sub_67163D8",
+      "name": "_LoadGodot@0",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1767,7 +1767,7 @@
     {
       "start": 108095131,
       "end": 108095470,
-      "name": "sub_671669B",
+      "name": "_ResolveThunk@20",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1777,7 +1777,7 @@
     {
       "start": 108095470,
       "end": 108095483,
-      "name": "sub_67167EE",
+      "name": "_GodotFailFormatMessageW@28",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1787,7 +1787,7 @@
     {
       "start": 108095483,
       "end": 108095488,
-      "name": "sub_67167FB",
+      "name": "_GodotFailGetProcAddress@8",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -1797,7 +1797,7 @@
     {
       "start": 108095488,
       "end": 108095501,
-      "name": "sub_6716800",
+      "name": "_GodotFailGetStringTypeExW@20",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1807,7 +1807,7 @@
     {
       "start": 108095501,
       "end": 108095514,
-      "name": "sub_671680D",
+      "name": "_GodotFailLoadLibraryW@4",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1817,7 +1817,7 @@
     {
       "start": 108095514,
       "end": 108095555,
-      "name": "sub_671681A",
+      "name": "_GodotFaillstrcatW@8",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1827,7 +1827,7 @@
     {
       "start": 108095555,
       "end": 108095596,
-      "name": "sub_6716843",
+      "name": "_GodotFaillstrcpyW@8",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1837,7 +1837,7 @@
     {
       "start": 108095596,
       "end": 108095609,
-      "name": "sub_671686C",
+      "name": "_GodotFaillstrcpynW@12",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1847,7 +1847,7 @@
     {
       "start": 108095609,
       "end": 108095650,
-      "name": "sub_6716879",
+      "name": "_GodotFaillstrlenW@4",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1857,7 +1857,7 @@
     {
       "start": 108095650,
       "end": 108095696,
-      "name": "sub_67168A2",
+      "name": "_GodotFailMultiByteToWideChar@24",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1867,7 +1867,7 @@
     {
       "start": 108095696,
       "end": 108095742,
-      "name": "sub_67168D0",
+      "name": "_GodotFailWideCharToMultiByte@32",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1877,7 +1877,7 @@
     {
       "start": 108095742,
       "end": 108095783,
-      "name": "sub_67168FE",
+      "name": "_GodotFailIsWindowUnicode@4",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1887,7 +1887,7 @@
     {
       "start": 108095783,
       "end": 108095796,
-      "name": "sub_6716927",
+      "name": "_GodotFailLoadStringW@16",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1897,7 +1897,7 @@
     {
       "start": 108095796,
       "end": 108095808,
-      "name": "sub_6716934",
+      "name": "_GodotFailwsprintfW",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1907,7 +1907,7 @@
     {
       "start": 108095808,
       "end": 108095849,
-      "name": "sub_6716940",
+      "name": "_GodotFailGetTextExtentPoint32W@16",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -1917,7 +1917,7 @@
     {
       "start": 108095850,
       "end": 108095856,
-      "name": "VerQueryValueA",
+      "name": "_VerQueryValueA@16",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -1927,7 +1927,7 @@
     {
       "start": 108095856,
       "end": 108095862,
-      "name": "GetFileVersionInfoA",
+      "name": "_GetFileVersionInfoA@16",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -1937,7 +1937,7 @@
     {
       "start": 108095862,
       "end": 108095868,
-      "name": "GetFileVersionInfoSizeA",
+      "name": "_GetFileVersionInfoSizeA@8",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -1947,7 +1947,7 @@
     {
       "start": 108095868,
       "end": 108095874,
-      "name": "ImmIsIME",
+      "name": "_ImmIsIME@4",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -1957,7 +1957,7 @@
     {
       "start": 108095874,
       "end": 108095880,
-      "name": "ImmReleaseContext",
+      "name": "_ImmReleaseContext@8",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -1967,7 +1967,7 @@
     {
       "start": 108095880,
       "end": 108095886,
-      "name": "ImmGetContext",
+      "name": "_ImmGetContext@4",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -1977,7 +1977,7 @@
     {
       "start": 108095886,
       "end": 108095892,
-      "name": "ImmGetConversionStatus",
+      "name": "_ImmGetConversionStatus@12",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -1987,7 +1987,7 @@
     {
       "start": 108095892,
       "end": 108095898,
-      "name": "ImmAssociateContext",
+      "name": "_ImmAssociateContext@8",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -1997,7 +1997,7 @@
     {
       "start": 108095898,
       "end": 108095904,
-      "name": "ImmGetCandidateListA",
+      "name": "_ImmGetCandidateListA@16",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -2007,7 +2007,7 @@
     {
       "start": 108095904,
       "end": 108095910,
-      "name": "ImmGetCandidateListW",
+      "name": "_ImmGetCandidateListW@16",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -2017,7 +2017,7 @@
     {
       "start": 108095910,
       "end": 108095916,
-      "name": "ImmGetCompositionStringW",
+      "name": "_ImmGetCompositionStringW@16",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -2027,7 +2027,7 @@
     {
       "start": 108095916,
       "end": 108095922,
-      "name": "ImmGetCompositionStringA",
+      "name": "_ImmGetCompositionStringA@16",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -2037,7 +2037,7 @@
     {
       "start": 108095922,
       "end": 108095928,
-      "name": "ImmGetIMEFileNameA",
+      "name": "_ImmGetIMEFileNameA@12",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -2047,7 +2047,7 @@
     {
       "start": 108095928,
       "end": 108095934,
-      "name": "ImmGetVirtualKey",
+      "name": "_ImmGetVirtualKey@4",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -2057,7 +2057,7 @@
     {
       "start": 108095934,
       "end": 108095940,
-      "name": "ImmNotifyIME",
+      "name": "_ImmNotifyIME@16",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -2067,7 +2067,7 @@
     {
       "start": 108095940,
       "end": 108095946,
-      "name": "ImmGetOpenStatus",
+      "name": "_ImmGetOpenStatus@4",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -2077,7 +2077,7 @@
     {
       "start": 108095946,
       "end": 108095952,
-      "name": "ImmGetDefaultIMEWnd",
+      "name": "_ImmGetDefaultIMEWnd@4",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -2087,7 +2087,7 @@
     {
       "start": 108095952,
       "end": 108095963,
-      "name": "sub_67169D0",
+      "name": "??3@YAXPAX@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -2107,7 +2107,7 @@
     {
       "start": 108095970,
       "end": 108095976,
-      "name": "_purecall",
+      "name": "__purecall",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -2117,7 +2117,7 @@
     {
       "start": 108095976,
       "end": 108095982,
-      "name": "__CxxFrameHandler",
+      "name": "___CxxFrameHandler",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -2127,7 +2127,7 @@
     {
       "start": 108095984,
       "end": 108095990,
-      "name": "free",
+      "name": "_free",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -2157,7 +2157,7 @@
     {
       "start": 108096212,
       "end": 108096234,
-      "name": "unknown_libname_1",
+      "name": "?ArrayUnwindFilter@@YAHPAU_EXCEPTION_POINTERS@@@Z",
       "thunk": false,
       "lib": true,
       "static": false,
@@ -2177,7 +2177,7 @@
     {
       "start": 108096288,
       "end": 108096294,
-      "name": "_ftol",
+      "name": "__ftol",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -2197,7 +2197,7 @@
     {
       "start": 108096465,
       "end": 108096622,
-      "name": "DllEntryPoint",
+      "name": "__DllMainCRTStartup@12",
       "thunk": false,
       "lib": true,
       "static": false,
@@ -2207,7 +2207,7 @@
     {
       "start": 108096622,
       "end": 108096628,
-      "name": "_except_handler3",
+      "name": "__except_handler3",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -2227,7 +2227,7 @@
     {
       "start": 108096634,
       "end": 108096640,
-      "name": "_initterm",
+      "name": "__initterm",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -2243,32 +2243,19 @@
       "static": false,
       "public": false,
       "thunk_target": null
-    },
-    {
-      "start": 108096736,
-      "end": 108096744,
-      "name": "sub_6716CE0",
-      "thunk": false,
-      "lib": false,
-      "static": false,
-      "public": false,
-      "thunk_target": null
-    },
-    {
-      "start": 108096744,
-      "end": 108096754,
-      "name": "??0IMEInputBox@@QAE@PBUtagLOGFONTA@@@Z_SEH",
-      "thunk": false,
-      "lib": false,
-      "static": false,
-      "public": false,
-      "thunk_target": null
     }
   ],
   "names": [
     {
+      "addr": 0,
+      "name": "__except_list",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
       "addr": 108073136,
-      "name": "nullsub_1",
+      "name": "?SetPosition@CSymbolFont@@UAEXHH@Z",
       "public": false,
       "weak": false,
       "is_func": true
@@ -2433,20 +2420,6 @@
       "public": true,
       "weak": false,
       "is_func": true
-    },
-    {
-      "addr": 108074916,
-      "name": "def_671176E",
-      "public": false,
-      "weak": false,
-      "is_func": false
-    },
-    {
-      "addr": 108074940,
-      "name": "jpt_671176E",
-      "public": false,
-      "weak": false,
-      "is_func": false
     },
     {
       "addr": 108074960,
@@ -2701,20 +2674,6 @@
       "is_func": true
     },
     {
-      "addr": 108079359,
-      "name": "def_671288A",
-      "public": false,
-      "weak": false,
-      "is_func": false
-    },
-    {
-      "addr": 108079368,
-      "name": "jpt_671288A",
-      "public": false,
-      "weak": false,
-      "is_func": false
-    },
-    {
       "addr": 108079440,
       "name": "?CharFilter@CInputBox@@UBE_NG@Z",
       "public": true,
@@ -2855,176 +2814,127 @@
       "is_func": true
     },
     {
-      "addr": 108081578,
-      "name": "def_671315E",
-      "public": false,
-      "weak": false,
-      "is_func": false
-    },
-    {
-      "addr": 108083520,
-      "name": "jpt_671315E",
-      "public": false,
-      "weak": false,
-      "is_func": false
-    },
-    {
-      "addr": 108085609,
-      "name": "def_6713E66",
-      "public": false,
-      "weak": false,
-      "is_func": false
-    },
-    {
-      "addr": 108085612,
-      "name": "def_6713A04",
-      "public": false,
-      "weak": false,
-      "is_func": false
-    },
-    {
-      "addr": 108085628,
-      "name": "jpt_6713A04",
-      "public": false,
-      "weak": false,
-      "is_func": false
-    },
-    {
-      "addr": 108085828,
-      "name": "jpt_6713E66",
-      "public": false,
-      "weak": false,
-      "is_func": false
-    },
-    {
-      "addr": 108091305,
-      "name": "def_6715654",
-      "public": false,
-      "weak": false,
-      "is_func": false
-    },
-    {
       "addr": 108092032,
-      "name": "jpt_6715654",
+      "name": "$L53359",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108095850,
-      "name": "VerQueryValueA",
+      "name": "_VerQueryValueA@16",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095856,
-      "name": "GetFileVersionInfoA",
+      "name": "_GetFileVersionInfoA@16",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095862,
-      "name": "GetFileVersionInfoSizeA",
+      "name": "_GetFileVersionInfoSizeA@8",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095868,
-      "name": "ImmIsIME",
+      "name": "_ImmIsIME@4",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095874,
-      "name": "ImmReleaseContext",
+      "name": "_ImmReleaseContext@8",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095880,
-      "name": "ImmGetContext",
+      "name": "_ImmGetContext@4",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095886,
-      "name": "ImmGetConversionStatus",
+      "name": "_ImmGetConversionStatus@12",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095892,
-      "name": "ImmAssociateContext",
+      "name": "_ImmAssociateContext@8",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095898,
-      "name": "ImmGetCandidateListA",
+      "name": "_ImmGetCandidateListA@16",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095904,
-      "name": "ImmGetCandidateListW",
+      "name": "_ImmGetCandidateListW@16",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095910,
-      "name": "ImmGetCompositionStringW",
+      "name": "_ImmGetCompositionStringW@16",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095916,
-      "name": "ImmGetCompositionStringA",
+      "name": "_ImmGetCompositionStringA@16",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095922,
-      "name": "ImmGetIMEFileNameA",
+      "name": "_ImmGetIMEFileNameA@12",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095928,
-      "name": "ImmGetVirtualKey",
+      "name": "_ImmGetVirtualKey@4",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095934,
-      "name": "ImmNotifyIME",
+      "name": "_ImmNotifyIME@16",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095940,
-      "name": "ImmGetOpenStatus",
+      "name": "_ImmGetOpenStatus@4",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095946,
-      "name": "ImmGetDefaultIMEWnd",
+      "name": "_ImmGetDefaultIMEWnd@4",
       "public": false,
       "weak": false,
       "is_func": true
@@ -3038,21 +2948,21 @@
     },
     {
       "addr": 108095970,
-      "name": "_purecall",
+      "name": "__purecall",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095976,
-      "name": "__CxxFrameHandler",
+      "name": "___CxxFrameHandler",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108095984,
-      "name": "free",
+      "name": "_free",
       "public": false,
       "weak": false,
       "is_func": true
@@ -3073,7 +2983,7 @@
     },
     {
       "addr": 108096212,
-      "name": "unknown_libname_1",
+      "name": "?ArrayUnwindFilter@@YAHPAU_EXCEPTION_POINTERS@@@Z",
       "public": false,
       "weak": false,
       "is_func": true
@@ -3086,22 +2996,8 @@
       "is_func": true
     },
     {
-      "addr": 108096252,
-      "name": "probepages",
-      "public": false,
-      "weak": false,
-      "is_func": false
-    },
-    {
-      "addr": 108096272,
-      "name": "lastpage",
-      "public": false,
-      "weak": false,
-      "is_func": false
-    },
-    {
       "addr": 108096288,
-      "name": "_ftol",
+      "name": "__ftol",
       "public": false,
       "weak": false,
       "is_func": true
@@ -3115,14 +3011,14 @@
     },
     {
       "addr": 108096465,
-      "name": "DllEntryPoint",
+      "name": "__DllMainCRTStartup@12",
       "public": true,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 108096622,
-      "name": "_except_handler3",
+      "name": "__except_handler3",
       "public": false,
       "weak": false,
       "is_func": true
@@ -3136,7 +3032,7 @@
     },
     {
       "addr": 108096634,
-      "name": "_initterm",
+      "name": "__initterm",
       "public": false,
       "weak": false,
       "is_func": true
@@ -3149,519 +3045,547 @@
       "is_func": true
     },
     {
+      "addr": 108096672,
+      "name": "$L51350",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
       "addr": 108096683,
-      "name": "??1IMEFocus@@UAE@XZ_SEH",
+      "name": "$L51914",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108096704,
+      "name": "$L51924",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108096715,
-      "name": "??0IMEFocus@@QAE@PAUHWND__@@@Z_SEH",
+      "name": "$L51988",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108096736,
+      "name": "$L52997",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108096744,
-      "name": "??0IMEInputBox@@QAE@PBUtagLOGFONTA@@@Z_SEH",
+      "name": "$L53004",
       "public": false,
       "weak": false,
-      "is_func": true
+      "is_func": false
     },
     {
       "addr": 108097536,
-      "name": "RegCloseKey",
+      "name": "__imp__RegCloseKey@4",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097540,
-      "name": "RegOpenKeyExA",
+      "name": "__imp__RegOpenKeyExA@20",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097544,
-      "name": "RegQueryValueExA",
+      "name": "__imp__RegQueryValueExA@24",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097552,
-      "name": "DeleteObject",
+      "name": "__imp__DeleteObject@4",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097556,
-      "name": "CreateFontIndirectA",
+      "name": "__imp__CreateFontIndirectA@4",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097560,
-      "name": "GetTextExtentPoint32A",
+      "name": "__imp__GetTextExtentPoint32A@16",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097564,
-      "name": "SelectObject",
+      "name": "__imp__SelectObject@8",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097568,
-      "name": "CreateCompatibleDC",
+      "name": "__imp__CreateCompatibleDC@4",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097576,
-      "name": "__imp_ImmAssociateContext",
+      "name": "__imp__ImmAssociateContext",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097580,
-      "name": "__imp_ImmGetCandidateListA",
+      "name": "__imp__ImmGetCandidateListA",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097584,
-      "name": "__imp_ImmGetCandidateListW",
+      "name": "__imp__ImmGetCandidateListW",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097588,
-      "name": "__imp_ImmGetCompositionStringW",
+      "name": "__imp__ImmGetCompositionStringW",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097592,
-      "name": "__imp_ImmGetConversionStatus",
+      "name": "__imp__ImmGetConversionStatus",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097596,
-      "name": "__imp_ImmGetVirtualKey",
+      "name": "__imp__ImmGetVirtualKey",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097600,
-      "name": "__imp_ImmNotifyIME",
+      "name": "__imp__ImmNotifyIME",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097604,
-      "name": "__imp_ImmGetOpenStatus",
+      "name": "__imp__ImmGetOpenStatus",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097608,
-      "name": "__imp_ImmGetDefaultIMEWnd",
+      "name": "__imp__ImmGetDefaultIMEWnd",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097612,
-      "name": "__imp_ImmGetContext",
+      "name": "__imp__ImmGetContext",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097616,
-      "name": "__imp_ImmGetIMEFileNameA",
+      "name": "__imp__ImmGetIMEFileNameA",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097620,
-      "name": "__imp_ImmGetCompositionStringA",
+      "name": "__imp__ImmGetCompositionStringA",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097624,
-      "name": "__imp_ImmReleaseContext",
+      "name": "__imp__ImmReleaseContext",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097628,
-      "name": "__imp_ImmIsIME",
+      "name": "__imp__ImmIsIME",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097636,
-      "name": "lstrcpyA",
+      "name": "__imp__lstrcpyA@8",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097640,
-      "name": "lstrlenA",
+      "name": "__imp__lstrlenA@4",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097644,
-      "name": "IsDBCSLeadByteEx",
+      "name": "__imp__IsDBCSLeadByteEx@8",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097648,
-      "name": "GetLocaleInfoA",
+      "name": "__imp__GetLocaleInfoA@16",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097652,
-      "name": "lstrcatA",
+      "name": "__imp__lstrcatA@8",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097656,
-      "name": "InterlockedExchange",
+      "name": "__imp__InterlockedExchange@8",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097660,
-      "name": "FreeLibrary",
+      "name": "__imp__FreeLibrary@4",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097664,
-      "name": "GetModuleHandleA",
+      "name": "__imp__GetModuleHandleA@4",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097668,
-      "name": "GetModuleFileNameA",
+      "name": "__imp__GetModuleFileNameA@12",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097672,
-      "name": "CompareStringA",
+      "name": "__imp__CompareStringA@24",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097676,
-      "name": "GetSystemDirectoryA",
+      "name": "__imp__GetSystemDirectoryA@8",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097680,
-      "name": "FlushInstructionCache",
+      "name": "__imp__FlushInstructionCache@12",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097684,
-      "name": "GetWindowsDirectoryA",
+      "name": "__imp__GetWindowsDirectoryA@8",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097688,
-      "name": "GetVersion",
+      "name": "__imp__GetVersion@0",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097692,
-      "name": "SetLastError",
+      "name": "__imp__SetLastError@4",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097696,
-      "name": "DisableThreadLibraryCalls",
+      "name": "__imp__DisableThreadLibraryCalls@4",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097700,
-      "name": "GetTickCount",
+      "name": "__imp__GetTickCount@0",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097704,
-      "name": "LoadLibraryA",
+      "name": "__imp__LoadLibraryA@4",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097708,
-      "name": "GetVersionExA",
+      "name": "__imp__GetVersionExA@4",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097712,
-      "name": "IsDBCSLeadByte",
+      "name": "__imp__IsDBCSLeadByte@4",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097716,
-      "name": "GetLastError",
+      "name": "__imp__GetLastError@0",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097720,
-      "name": "VirtualQuery",
+      "name": "__imp__VirtualQuery@12",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097728,
-      "name": "__imp__ftol",
+      "name": "__imp___ftol",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097732,
-      "name": "malloc",
+      "name": "__imp__malloc",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097736,
-      "name": "__imp_free",
+      "name": "__imp__free",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097740,
-      "name": "memmove",
+      "name": "__imp__memmove",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097744,
-      "name": "__imp__purecall",
+      "name": "__imp___purecall",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097748,
-      "name": "wcsncpy",
+      "name": "__imp__wcsncpy",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097752,
-      "name": "__imp___CxxFrameHandler",
+      "name": "__imp____CxxFrameHandler",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097756,
-      "name": "__imp__except_handler3",
+      "name": "__imp___except_handler3",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097760,
-      "name": "__imp_?terminate@@YAXXZ",
+      "name": "__imp__terminate",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097764,
-      "name": "__imp_??2@YAPAXI@Z",
+      "name": "__imp__operator_new",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097768,
-      "name": "_adjust_fdiv",
+      "name": "__imp___adjust_fdiv",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097772,
-      "name": "__imp__initterm",
+      "name": "__imp___initterm",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097780,
-      "name": "PostMessageA",
+      "name": "__imp__PostMessageA@16",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097784,
-      "name": "GetAsyncKeyState",
+      "name": "__imp__GetAsyncKeyState@4",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097788,
-      "name": "GetClientRect",
+      "name": "__imp__GetClientRect@8",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097792,
-      "name": "GetCaretBlinkTime",
+      "name": "__imp__GetCaretBlinkTime@0",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097796,
-      "name": "GetFocus",
+      "name": "__imp__GetFocus@0",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097800,
-      "name": "GetKeyboardLayout",
+      "name": "__imp__GetKeyboardLayout@4",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097804,
-      "name": "SendMessageA",
+      "name": "__imp__SendMessageA@16",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097808,
-      "name": "GetKeyState",
+      "name": "__imp__GetKeyState@4",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097812,
-      "name": "GetKeyboardLayoutList",
+      "name": "__imp__GetKeyboardLayoutList@8",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097820,
-      "name": "__imp_GetFileVersionInfoSizeA",
+      "name": "__imp__GetFileVersionInfoSizeA",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097824,
-      "name": "__imp_VerQueryValueA",
+      "name": "__imp__VerQueryValueA",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097828,
-      "name": "__imp_GetFileVersionInfoA",
+      "name": "__imp__GetFileVersionInfoA",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097836,
-      "name": "CoCreateInstance",
+      "name": "__imp__CoCreateInstance@20",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097840,
-      "name": "CoUninitialize",
+      "name": "__imp__CoUninitialize@0",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108097844,
-      "name": "CoInitialize",
+      "name": "__imp__CoInitialize@4",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108097856,
+      "name": "??_7CSymbolFont@@6B@",
       "public": false,
       "weak": false,
       "is_func": false
@@ -3688,288 +3612,407 @@
       "is_func": false
     },
     {
+      "addr": 108098028,
+      "name": "??_7CInputBoxFont@@6B@",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108098048,
+      "name": "__real@3faaaaab",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108098052,
+      "name": "__real@3f4ccccd",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108098056,
+      "name": "__real@3f200000",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108098060,
+      "name": "__real@3ee5c8f9",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108098064,
+      "name": "__real@406f400000000000",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108098072,
+      "name": "__real@3f000000",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108098076,
+      "name": "__real@bf000000",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108098080,
+      "name": "__real@40800000",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
       "addr": 108098084,
-      "name": "aUser32Dll_0",
+      "name": "??_C@_0L@HKL@user32?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098096,
-      "name": "aIswindowunicod",
+      "name": "??_C@_0BA@HEEI@IsWindowUnicode?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098112,
-      "name": "ModuleName",
+      "name": "??_C@_0N@IDOE@kernel32?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098128,
-      "name": "aLoadlibraryw",
+      "name": "??_C@_0N@ENMI@LoadLibraryW?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098144,
-      "name": "aLstrcpynw",
+      "name": "??_C@_09JLNF@lstrcpynW?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098156,
-      "name": "aWidechartomult",
+      "name": "??_C@_0BE@NDAJ@WideCharToMultiByte?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098176,
-      "name": "aGdi32Dll_0",
+      "name": "??_C@_09MIFK@gdi32?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098188,
-      "name": "aGettextextentp",
+      "name": "??_C@_0BG@EBKJ@GetTextExtentPoint32W?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098212,
-      "name": "aGetversionexw",
+      "name": "??_C@_0O@CICE@GetVersionExW?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098228,
-      "name": "aWsprintfw",
+      "name": "??_C@_09IPAI@wsprintfW?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098240,
-      "name": "aLoadstringw",
+      "name": "??_C@_0M@BOBB@LoadStringW?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098252,
-      "name": "aLstrlenw",
+      "name": "??_C@_08GFMK@lstrlenW?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098264,
-      "name": "aGetstringtypee",
+      "name": "??_C@_0BB@IALJ@GetStringTypeExW?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098284,
-      "name": "aFormatmessagew",
+      "name": "??_C@_0P@BFLB@FormatMessageW?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098300,
-      "name": "aMultibytetowid",
+      "name": "??_C@_0BE@BKEB@MultiByteToWideChar?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098320,
-      "name": "aLstrcpyw",
+      "name": "??_C@_08IFDO@lstrcpyW?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098332,
-      "name": "aLstrcatw",
+      "name": "??_C@_08PBG@lstrcatW?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098344,
-      "name": "aGetprocaddress",
+      "name": "??_C@_0P@DGOG@GetProcAddress?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098360,
-      "name": "aSendmessagew",
+      "name": "??_C@_0N@PKLO@SendMessageW?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098376,
-      "name": "aMsvfw32Dll",
+      "name": "??_C@_0M@EGDI@msvfw32?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098388,
-      "name": "aSensapiDll",
+      "name": "??_C@_0M@PHAH@sensapi?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098400,
-      "name": "aOledlgDll",
+      "name": "??_C@_0L@LBNO@oledlg?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098412,
-      "name": "aOleaccDll",
+      "name": "??_C@_0L@OAOJ@oleacc?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098424,
-      "name": "aSecur32Dll",
+      "name": "??_C@_0M@DIIA@secur32?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098436,
-      "name": "aAvicap32Dll",
+      "name": "??_C@_0N@GMEL@avicap32?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098452,
-      "name": "aWinspoolDrv",
+      "name": "??_C@_0N@KBDO@winspool?4drv?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098468,
-      "name": "aWinmmDll",
+      "name": "??_C@_09IEML@winmm?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098480,
-      "name": "aRasapi32Dll",
+      "name": "??_C@_0N@FJAI@rasapi32?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098496,
-      "name": "aMprDll",
+      "name": "??_C@_07BHIK@mpr?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098504,
-      "name": "aVersionDll_0",
+      "name": "??_C@_0M@IDGA@version?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098516,
-      "name": "aComdlg32Dll",
+      "name": "??_C@_0N@NIDA@comdlg32?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098532,
-      "name": "aShell32Dll",
+      "name": "??_C@_0M@IKNA@shell32?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098544,
-      "name": "aAdvapi32Dll_0",
+      "name": "??_C@_0N@MBOE@advapi32?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098560,
-      "name": "aUnicowsDll",
+      "name": "??_C@_0M@JDOH@unicows?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098572,
-      "name": "aSoftwareMicros_0",
+      "name": "_c_szReg",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098616,
-      "name": "aCommonfilesdir",
+      "name": "_c_szVal",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098632,
-      "name": "aMicrosoftShare",
+      "name": "_c_szPath",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098656,
-      "name": "aRegqueryvaluee",
+      "name": "??_C@_0BB@NLHO@RegQueryValueExA?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098676,
-      "name": "aRegopenkeyexa",
+      "name": "??_C@_0O@LPP@RegOpenKeyExA?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108098708,
-      "name": "rclsid",
+      "name": "_CLSID_TF_LangBarMgr",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108099588,
-      "name": "riid",
+      "name": "_IID_ITfLangBarMgr",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108099816,
+      "name": "$T42251",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108099832,
+      "name": "$T42265",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108099844,
+      "name": "$T51916",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108099852,
+      "name": "$T51911",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108099880,
+      "name": "$T51989",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108099888,
+      "name": "$T51987",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108099916,
+      "name": "$T53005",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108099924,
+      "name": "$T53003",
       "public": false,
       "weak": false,
       "is_func": false
@@ -4690,168 +4733,287 @@
     },
     {
       "addr": 108105728,
-      "name": "First",
+      "name": "___xc_a",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108105740,
-      "name": "Last",
+      "name": "___xc_z",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108105760,
-      "name": "LibFileName",
+      "name": "??_C@_09JCIG@ImeUi?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108105772,
-      "name": "aImeuiDll_0",
+      "name": "??_C@_1BE@CLDA@?$AAI?$AAm?$AAe?$AAU?$AAi?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108105792,
+      "name": "?iBuffer@?1??LoadResString@@YAPBGPAUHINSTANCE__@@I@Z@4HA",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108105796,
-      "name": "aDNotDefined",
+      "name": "??_C@_1BO@LDDD@?$AA?$CF?$AAd?$AA?5?$AAN?$AAo?$AAt?$AA?5?$AAd?$AAe?$AAf?$AAi?$AAn?$AAe?$AAd?$AA?$AA@",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108105832,
+      "name": "_gSkinIME",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108105892,
+      "name": "_g_bVerticalCand",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108105893,
+      "name": "_g_bInsertMode",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108105896,
+      "name": "_g_aszIndicator",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108105916,
+      "name": "?lAlt@?1??ImeUi_ProcessMessage@@YAJPAUHWND__@@IIJPA_N@Z@4JA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108105920,
+      "name": "?lCtrl@?1??ImeUi_ProcessMessage@@YAJPAUHWND__@@IIJPA_N@Z@4JA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108105924,
+      "name": "?lShift@?1??ImeUi_ProcessMessage@@YAJPAUHWND__@@IIJPA_N@Z@4JA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108105928,
+      "name": "_aHotKeys",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106088,
+      "name": "?prevRestore@?1??ImeUi_ToggleLanguageBar@@YAXH@Z@4HA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106092,
+      "name": "?iShowStatusWindow@?3??ImeUi_ToggleLanguageBar@@YAXH@Z@4HA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106096,
+      "name": "??_C@_13JOHM@0B?$AA?$AA@",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106100,
+      "name": "??_C@_13GPOH@?$KM?$AA?$AA?$AA@",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106104,
+      "name": "??_C@_13KACC@N?9?$AA?$AA@",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106108,
+      "name": "??_C@_13NHLM@?$AAA?$AA?$AA@",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106112,
+      "name": "??_C@_13GDLP@?$AA0?$AA?$AA@",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106116,
+      "name": "??_C@_13ECNF@?$AA?5?$AA?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106120,
-      "name": "aImmdisabletext",
+      "name": "??_C@_0BL@POML@ImmDisableTextFrameService?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106148,
-      "name": "aImmunlockimcc",
+      "name": "??_C@_0O@FJJL@ImmUnlockIMCC?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106164,
-      "name": "aImmlockimcc",
+      "name": "??_C@_0M@GILH@ImmLockIMCC?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106176,
-      "name": "aImmunlockimc",
+      "name": "??_C@_0N@OCCG@ImmUnlockIMC?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106192,
-      "name": "aImmlockimc",
+      "name": "??_C@_0L@MOLM@ImmLockIMC?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106204,
-      "name": "aImm32Dll_0",
+      "name": "??_C@_09OEKH@imm32?4dll?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106216,
-      "name": "SubBlock",
+      "name": "??_C@_01PCFE@?2?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106220,
-      "name": "aMsscipyaIme",
+      "name": "??_C@_0N@LAND@MSSCIPYA?4IME?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106236,
-      "name": "aPintlgntIme",
+      "name": "??_C@_0N@HDNE@PINTLGNT?4IME?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106252,
-      "name": "aMstciphaIme",
+      "name": "??_C@_0N@NADO@MSTCIPHA?4IME?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106268,
-      "name": "aCintlgntIme",
+      "name": "??_C@_0N@BLED@CINTLGNT?4IME?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106284,
-      "name": "String2",
+      "name": "??_C@_0N@MEHO@TINTLGNT?4IME?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106300,
-      "name": "ValueName",
+      "name": "??_C@_0BB@JABD@keyboard?5mapping?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106320,
-      "name": "aTintlgnt",
+      "name": "??_C@_08HLIO@TINTLGNT?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106332,
-      "name": "aMstciph",
+      "name": "??_C@_07PHH@MSTCIPH?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106340,
-      "name": "aSoftwareMicros",
+      "name": "??_C@_0CL@IFFN@software?2microsoft?2windows?2curre@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106384,
-      "name": "aShowreadingwin",
+      "name": "??_C@_0BC@LEE@ShowReadingWindow?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106404,
-      "name": "aGetreadingstri",
+      "name": "??_C@_0BB@FEGC@GetReadingString?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108106424,
-      "name": "lpLibFileName",
+      "name": "_m_rgDLLMap",
       "public": false,
       "weak": false,
       "is_func": false
@@ -4864,50 +5026,785 @@
       "is_func": false
     },
     {
+      "addr": 108106576,
+      "name": "__imp__GetTextExtentPoint32W@16",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106580,
+      "name": "__imp__FormatMessageW@28",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106584,
+      "name": "__imp__GetProcAddress@8",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106588,
+      "name": "__imp__GetStringTypeExW@20",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106592,
+      "name": "__imp__GetVersionExW@4",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106596,
+      "name": "__imp__LoadLibraryW@4",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106600,
+      "name": "__imp__MultiByteToWideChar@24",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106604,
+      "name": "__imp__WideCharToMultiByte@32",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106608,
+      "name": "__imp__lstrcatW@8",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106612,
+      "name": "__imp__lstrcpyW@8",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106616,
+      "name": "__imp__lstrcpynW@12",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106620,
+      "name": "__imp__lstrlenW@4",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106624,
+      "name": "__imp__IsWindowUnicode@4",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106628,
+      "name": "__imp__LoadStringW@16",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106632,
+      "name": "__imp__SendMessageW@16",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106636,
+      "name": "__imp__wsprintfW",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106640,
+      "name": "_g_SymbolFont",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106660,
+      "name": "?ia@?1??GetDefaultAppearance@IMEFocus@@QAEPBU_IMEUI_APPEARANCE@@XZ@4U3@A",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106720,
+      "name": "_g_pFocus",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106724,
+      "name": "?bInitialized@?1??GetDefaultAppearance@IMEFocus@@QAEPBU_IMEUI_APPEARANCE@@XZ@4_NA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108106728,
+      "name": "?szBuffer@?1??LoadResString@@YAPBGPAUHINSTANCE__@@I@Z@4PAY0EAA@GA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108114920,
+      "name": "?bChecked@?1??GetTextExtentPoint32_W@@YAHPAUHDC__@@PBGHPAUtagSIZE@@@Z@4_NA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108114921,
+      "name": "?bIsNT@?1??GetTextExtentPoint32_W@@YAHPAUHDC__@@PBGHPAUtagSIZE@@@Z@4_NA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108114924,
+      "name": "_g_dwPrevLangBarFloat",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
       "addr": 108114928,
-      "name": "String",
+      "name": "?szEmpty@?9??GetTextExtentPoint32_W@@YAHPAUHDC__@@PBGHPAUtagSIZE@@@Z@4PADA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108114932,
+      "name": "?s_chLeadByte@?1??HandleMultiByteChar@CInputBox@@QAE_ND@Z@4DA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108114936,
+      "name": "_g_himcOrg",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108114940,
+      "name": "__SendCompString",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108114944,
+      "name": "_g_dwIMELevel",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108114948,
+      "name": "?ImeUiCallback_Free@@3P6AXPAX@ZA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108114952,
+      "name": "?ImeUiCallback_Malloc@@3P6APAXI@ZA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108114960,
+      "name": "_g_szCompAttrString",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108115216,
+      "name": "_g_CaretInfo",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108115252,
+      "name": "?gSkinCompStr@@3U_SkinCompStr@@A",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108115272,
+      "name": "?_GetReadingString@@3P6GIKIPAGPAH1PAI@ZA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108115276,
+      "name": "_g_hwndMain",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108115280,
+      "name": "__ImmUnlockIMCC",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108115284,
+      "name": "_g_iReadingError",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108115288,
+      "name": "__ImmUnlockIMC",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108115296,
+      "name": "_g_szReadingString",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108115360,
+      "name": "__ImmLockIMC",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108115368,
+      "name": "_g_szMultiLineCompString",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108115880,
+      "name": "_g_dwPrevFloat",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108115884,
+      "name": "?ImeUiCallback_DrawRect@@3P6AXHHHHK@ZA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108115888,
+      "name": "_g_screenHeight",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108115892,
+      "name": "_g_dwIMELevelSaved",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108115896,
+      "name": "_g_bChineseIME",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108115897,
+      "name": "_g_bIme",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108115904,
+      "name": "_g_szCompositionString",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108116416,
+      "name": "__ImmGetCandidateList",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108116424,
+      "name": "_LeadByteTable",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108116680,
+      "name": "_g_screenWidth",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108116684,
+      "name": "?ImeUiCallback_DrawFans@@3P6AXPBU_IMEUI_VERTEX@@I@ZA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108116688,
+      "name": "_g_szCandidate",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108121808,
+      "name": "__GetCandidateList",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108121812,
+      "name": "__ImmLockIMCC",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108121816,
+      "name": "_g_dwSelection",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108121824,
+      "name": "_lastSwirl",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108121832,
+      "name": "_g_uCandPageSize",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108121836,
+      "name": "_g_dwCount",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108121840,
+      "name": "?ImeUiCallback_OnChar@@3P6AXG@ZA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108121844,
+      "name": "?_ShowReadingWindow@@3P6GHKH@ZA",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108121848,
-      "name": "VersionInformation",
+      "name": "_g_osi",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108121996,
-      "name": "lParam",
+      "name": "?ImeUiCallback_OnKey@@3P6AXI@ZA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122000,
+      "name": "_g_pszIndicatior",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122004,
+      "name": "__ImmGetCompositionString",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108122008,
-      "name": "hWnd",
+      "name": "_g_hwndCurr",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122012,
+      "name": "_g_bImeEnabled",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122016,
+      "name": "_g_IMECursorBytes",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122020,
+      "name": "_g_IMECursorChars",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122024,
+      "name": "_g_bDisableImeCompletely",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122028,
+      "name": "_g_bReadingWindow",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122029,
+      "name": "_g_bHorizontalReading",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122032,
+      "name": "_g_uCaretBlinkTime",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122036,
+      "name": "_g_uCaretBlinkLast",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122040,
+      "name": "_g_bCaretDraw",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122041,
+      "name": "_bIsSendingKeyMessage",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122042,
+      "name": "_g_bInitialized",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122043,
+      "name": "_g_bCandList",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122044,
+      "name": "_g_dwState",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122048,
+      "name": "_swirl",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122052,
+      "name": "_g_hklCurrent",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108122056,
-      "name": "CodePage",
+      "name": "_g_uCodePage",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122060,
+      "name": "?bHimcOrgSaved@?1??ImeUi_Initialize@@YA_NPAUHWND__@@_N@Z@4_NA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122064,
+      "name": "?hklPrev@?1??GetImeId@@YAKI@Z@4PAUHKL__@@A",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122068,
+      "name": "?dwRet@?1??GetImeId@@YAKI@Z@4PAKA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122076,
+      "name": "?bProcessing@?1??ImeUi_FinalizeString@@YAX_N@Z@4_NA",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122080,
+      "name": "?hklPrev@?1??CheckInputLocale@@YAXXZ@4PAUHKL__@@A",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122084,
+      "name": "?UniPlatform@?1??ResolveThunk@@9@20@4HA",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108122088,
-      "name": "hProcess",
+      "name": "?m_hinst@?1??ResolveThunk@@9@20@4PAUHINSTANCE__@@A",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122092,
+      "name": "___proc_attached",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122096,
+      "name": "__PfnLoadUnicows",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122100,
+      "name": "_Unicows_SendMessageW",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122104,
+      "name": "_Unicows_GetProcAddress",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122108,
+      "name": "_Unicows_lstrcatW",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122112,
+      "name": "_Unicows_lstrcpyW",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122116,
+      "name": "_Unicows_MultiByteToWideChar",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122120,
+      "name": "_Unicows_FormatMessageW",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122124,
+      "name": "_Unicows_GetStringTypeExW",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122128,
+      "name": "_Unicows_lstrlenW",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122132,
+      "name": "_Unicows_LoadStringW",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122136,
+      "name": "_Unicows_wsprintfW",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122140,
+      "name": "_Unicows_GetVersionExW",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122144,
+      "name": "_Unicows_GetTextExtentPoint32W",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122148,
+      "name": "_Unicows_WideCharToMultiByte",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122152,
+      "name": "_Unicows_lstrcpynW",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122156,
+      "name": "_Unicows_LoadLibraryW",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122160,
+      "name": "_Unicows_IsWindowUnicode",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122164,
+      "name": "__adjust_fdiv",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122168,
+      "name": "___onexitend",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 108122172,
-      "name": "Block",
+      "name": "___onexitbegin",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 108122176,
+      "name": "__pRawDllMain",
       "public": false,
       "weak": false,
       "is_func": false
@@ -4999,6 +5896,18 @@
       "target": 108096683
     },
     {
+      "addr": 108073433,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
+    },
+    {
+      "addr": 108073441,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
+    },
+    {
       "addr": 108073460,
       "type": "OFF32",
       "size": 4,
@@ -5011,10 +5920,28 @@
       "target": 108106720
     },
     {
+      "addr": 108073642,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
+    },
+    {
       "addr": 108073667,
       "type": "OFF32",
       "size": 4,
       "target": 108096715
+    },
+    {
+      "addr": 108073673,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
+    },
+    {
+      "addr": 108073681,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
     },
     {
       "addr": 108073730,
@@ -5111,6 +6038,12 @@
       "type": "OFF32",
       "size": 4,
       "target": 108097788
+    },
+    {
+      "addr": 108073911,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
     },
     {
       "addr": 108074033,
@@ -5755,10 +6688,28 @@
       "target": 108096744
     },
     {
+      "addr": 108080297,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
+    },
+    {
+      "addr": 108080305,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
+    },
+    {
       "addr": 108080320,
       "type": "OFF32",
       "size": 4,
       "target": 108097972
+    },
+    {
+      "addr": 108080401,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
     },
     {
       "addr": 108080419,
@@ -5767,10 +6718,28 @@
       "target": 108096744
     },
     {
+      "addr": 108080425,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
+    },
+    {
+      "addr": 108080433,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
+    },
+    {
       "addr": 108080462,
       "type": "OFF32",
       "size": 4,
       "target": 108097972
+    },
+    {
+      "addr": 108080550,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
     },
     {
       "addr": 108080993,
@@ -10951,6 +11920,24 @@
       "target": 108096622
     },
     {
+      "addr": 108096007,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
+    },
+    {
+      "addr": 108096015,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
+    },
+    {
+      "addr": 108096083,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
+    },
+    {
       "addr": 108096124,
       "type": "OFF32",
       "size": 4,
@@ -10961,6 +11948,24 @@
       "type": "OFF32",
       "size": 4,
       "target": 108096622
+    },
+    {
+      "addr": 108096135,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
+    },
+    {
+      "addr": 108096143,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
+    },
+    {
+      "addr": 108096201,
+      "type": "OFF32",
+      "size": 4,
+      "target": 0
     },
     {
       "addr": 108096290,

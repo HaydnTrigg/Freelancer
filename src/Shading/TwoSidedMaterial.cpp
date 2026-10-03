@@ -34,9 +34,7 @@ DECLARE_MATERIAL_WITH_IMPL( DcDtEcTwoMaterial,	TwoSidedMaterial, IS_SIMPLE );
 //-----------------------------------------------------------------------------
 GENRESULT TwoSidedMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE PrimitiveType, VertexBufferDesc *Vertices, U32 StartVertex, U32 NumVertices, U16 *FaceIndices, U32 NumFaceIndices, U32 im_rf_flags ) 
 {
-	IRP_VERTEXBUFFERHANDLE	vb;
-	void										*vbmem;
-	U32											num_verts;
+	VertexBufferAcquire	acquire;
 	U32 fvf = Vertices->vertex_format;
 
 	// first. Draw normaly
@@ -48,28 +46,20 @@ GENRESULT TwoSidedMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE P
 													FaceIndices, NumFaceIndices, im_rf_flags );
 
 	// second. change normal & change clock wise
-	if( FAILED( vbuffer_manager->acquire_vertex_buffer( fvf,
-														   Vertices->num_vertices, 
-														   0, 
-														   DDLOCK_DISCARDCONTENTS,
-														   0,
-														   &vb,
-														   &vbmem,
-														   &fvf,
-														   &num_verts ) ) ) return GR_OK;
+	if( FAILED( vbuffer_manager->acquire_vertex_buffer( (D3DFORMAT)fvf, Vertices->num_vertices, &acquire ) ) ) return GR_OK;
 
-	vbuffer_manager->copy_vertex_data( vbmem, fvf, Vertices );
+	vbuffer_manager->copy_vertex_data( acquire.lockptr, acquire.vertex_format, Vertices, 0, Vertices->num_vertices );
 
 	// Change Normal
 	int offsetNormal;
-	int dataSize = analyzeVFV( fvf, &offsetNormal, NULL );
-	Vector	*nrmlPtr	= (Vector*)( (U32)vbmem + offsetNormal );
+	int dataSize = analyzeVFV( acquire.vertex_format, &offsetNormal, NULL );
+	Vector	*nrmlPtr	= (Vector*)( (U32)acquire.lockptr + offsetNormal );
 	for ( U32 i = 0; i < Vertices->num_vertices; ++i  )
 	{
 		*nrmlPtr = nrmlPtr->negative();
 		nrmlPtr = (Vector*)( (U32)nrmlPtr + dataSize );
 	}
-	render_pipeline->release_vertex_buffer( vb );
+	vbuffer_manager->release_vertex_buffer( &acquire );
 
 	// change cull mode
 	DWORD culMode;
@@ -82,8 +72,7 @@ GENRESULT TwoSidedMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE P
 
 	render_pipeline->get_render_state( D3DRS_CULLMODE, &culMode );
 	render_pipeline->set_render_state( D3DRS_CULLMODE, tbl[ culMode - 1 ] );
-	render_pipeline->draw_indexed_primitive_vb(	PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
-	vbuffer_manager->release_vertex_buffer( vb );
+	render_pipeline->draw_indexed_primitive_vb(	PrimitiveType, acquire.vertex_buffer, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 
 	// restore cull mode
 	render_pipeline->set_render_state( D3DRS_CULLMODE, culMode );

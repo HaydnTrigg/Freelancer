@@ -1,36 +1,36 @@
 {
   "imeui.dll.obj": {
-    "sub_6711000": {
+    "?HasImeKeyboardLayout@@YA_NXZ": {
       "address": 108072960,
       "size": 110,
       "scope": "static"
     },
-    "sub_6711070": {
+    "_$E5": {
       "address": 108073072,
       "size": 5,
       "scope": "static"
     },
-    "sub_6711080": {
+    "_$E4": {
       "address": 108073088,
       "size": 30,
       "scope": "static"
     },
-    "sub_67110A0": {
+    "?SetColor@CSymbolFont@@UAEXK@Z": {
       "address": 108073120,
       "size": 10,
       "scope": "static"
     },
-    "nullsub_1": {
+    "?SetPosition@CSymbolFont@@UAEXHH@Z": {
       "address": 108073136,
       "size": 3,
       "scope": "static"
     },
-    "sub_67110C0": {
+    "?GetTextExtent@CSymbolFont@@UAEXPBGPAK1@Z": {
       "address": 108073152,
       "size": 23,
       "scope": "static"
     },
-    "sub_67110E0": {
+    "?DrawTextW@CSymbolFont@@UAEXPBG@Z": {
       "address": 108073184,
       "size": 33,
       "scope": "static"
@@ -40,22 +40,22 @@
       "size": 3,
       "scope": "global"
     },
-    "sub_6711120": {
+    "?DrawRectCallback@@YAXHHHHK@Z": {
       "address": 108073248,
       "size": 41,
       "scope": "static"
     },
-    "sub_6711150": {
+    "?DrawFansCallback@@YAXPBU_IMEUI_VERTEX@@I@Z": {
       "address": 108073296,
       "size": 38,
       "scope": "static"
     },
-    "sub_6711180": {
+    "?OnCharCallback@@YAXG@Z": {
       "address": 108073344,
       "size": 27,
       "scope": "static"
     },
-    "sub_67111A0": {
+    "?OnKeyDownCallback@@YAXI@Z": {
       "address": 108073376,
       "size": 21,
       "scope": "static"
@@ -167,7 +167,7 @@
     },
     "?WndProc@IMEFocus@@QAE_NPAUHWND__@@IIJPAH@Z": {
       "address": 108074768,
-      "size": 172,
+      "size": 188,
       "scope": "global"
     },
     "?GetDefaultAppearance@IMEFocus@@QAEPBU_IMEUI_APPEARANCE@@XZ": {
@@ -175,12 +175,12 @@
       "size": 548,
       "scope": "global"
     },
-    "sub_6711A00": {
+    "??1?$list@PAUIMEInputBox@@V?$allocator@PAUIMEInputBox@@@std@@@std@@QAE@XZ": {
       "address": 108075520,
       "size": 77,
       "scope": "static"
     },
-    "sub_6711A50": {
+    "??Eiterator@?$list@PAUIMEInputBox@@V?$allocator@PAUIMEInputBox@@@std@@@std@@QAE?AV012@H@Z": {
       "address": 108075600,
       "size": 15,
       "scope": "static"
@@ -260,7 +260,7 @@
       "size": 159,
       "scope": "global"
     },
-    "sub_6711CB0": {
+    "??_ECInputBox@@UAEPAXI@Z": {
       "address": 108076208,
       "size": 87,
       "scope": "static"
@@ -275,7 +275,7 @@
       "size": 171,
       "scope": "global"
     },
-    "sub_6711E70": {
+    "??_EIMEInputBox@@UAEPAXI@Z": {
       "address": 108076656,
       "size": 87,
       "scope": "static"
@@ -300,77 +300,77 @@
       "size": 233,
       "scope": "global"
     },
-    "sub_6712090": {
+    "??_EIMEFocus@@UAEPAXI@Z": {
       "address": 108077200,
       "size": 84,
       "scope": "static"
     },
-    "sub_67120F0": {
+    "?GetTextExtentPoint32_W@@YAHPAUHDC__@@PBGHPAUtagSIZE@@@Z": {
       "address": 108077296,
       "size": 233,
       "scope": "static"
     },
-    "sub_67121E0": {
+    "?StrToDword@@YAKPBGPAPAGH@Z": {
       "address": 108077536,
       "size": 189,
       "scope": "static"
     },
-    "sub_67122A0": {
+    "?LoadResString@@YAPBGPAUHINSTANCE__@@I@Z": {
       "address": 108077728,
       "size": 109,
       "scope": "static"
     },
-    "sub_6712310": {
+    "?HideLanguageBar@@YAXXZ": {
       "address": 108077840,
       "size": 108,
       "scope": "static"
     },
-    "sub_6712380": {
+    "?RestoreLanguageBar@@YAXXZ": {
       "address": 108077952,
       "size": 75,
       "scope": "static"
     },
-    "sub_67123D0": {
+    "??0CInputBoxFont@@QAE@PAUIMEInputBox@@@Z": {
       "address": 108078032,
       "size": 52,
       "scope": "static"
     },
-    "sub_6712410": {
+    "?DrawTextW@CInputBoxFont@@UAEXPBG@Z": {
       "address": 108078096,
       "size": 37,
       "scope": "static"
     },
-    "sub_6712440": {
+    "??1CInputBoxFont@@QAE@XZ": {
       "address": 108078144,
       "size": 55,
       "scope": "static"
     },
-    "sub_6712480": {
+    "?Update@CInputBoxFont@@QAEXXZ": {
       "address": 108078208,
       "size": 79,
       "scope": "static"
     },
-    "sub_67124D0": {
+    "?SetLogFont@CInputBoxFont@@QAEXPBUtagLOGFONTA@@@Z": {
       "address": 108078288,
       "size": 50,
       "scope": "static"
     },
-    "sub_6712510": {
+    "?SetHeight@CInputBoxFont@@UAEXI@Z": {
       "address": 108078352,
       "size": 23,
       "scope": "static"
     },
-    "sub_6712530": {
+    "?SetColor@CInputBoxFont@@UAEXK@Z": {
       "address": 108078384,
       "size": 10,
       "scope": "static"
     },
-    "sub_6712540": {
+    "?SetPosition@CInputBoxFont@@UAEXHH@Z": {
       "address": 108078400,
       "size": 17,
       "scope": "static"
     },
-    "sub_6712560": {
+    "?GetTextExtent@CInputBoxFont@@UAEXPBGPAK1@Z": {
       "address": 108078432,
       "size": 116,
       "scope": "static"
@@ -442,7 +442,7 @@
     },
     "?HandleKey@CInputBox@@UAE_NI@Z": {
       "address": 108079216,
-      "size": 150,
+      "size": 223,
       "scope": "global"
     },
     "?CharFilter@CInputBox@@UBE_NG@Z": {
@@ -545,477 +545,481 @@
       "size": 40,
       "scope": "global"
     },
-    "sub_6712F50": {
+    "_$E8": {
       "address": 108080976,
       "size": 5,
       "scope": "static"
     },
-    "sub_6712F60": {
+    "_$E7": {
       "address": 108080992,
       "size": 11,
       "scope": "static"
     },
-    "sub_6712F70": {
+    "?ImeUi_RenderUI@@YAX_N0@Z": {
       "address": 108081008,
-      "size": 2512,
+      "size": 2532,
       "scope": "static"
     },
-    "sub_6713960": {
+    "?DrawCaret@@YAXKKK@Z": {
       "address": 108083552,
       "size": 49,
       "scope": "static"
     },
-    "sub_67139A0": {
+    "?ImeUi_ProcessMessage@@YAJPAUHWND__@@IIJPA_N@Z": {
       "address": 108083616,
-      "size": 2009,
+      "size": 2244,
       "scope": "static"
     },
-    "sub_6714270": {
+    "?ComposeCandidateLine@@YAXPAGHPBG@Z": {
       "address": 108085872,
       "size": 97,
       "scope": "static"
     },
-    "sub_67142E0": {
+    "?SendControlKeys@@YAXII@Z": {
       "address": 108085984,
       "size": 119,
       "scope": "static"
     },
-    "sub_6714360": {
+    "?CancelCompString@@YAXPAUHWND__@@_NH@Z": {
       "address": 108086112,
       "size": 237,
       "scope": "static"
     },
-    "sub_6714450": {
+    "?MoveCaretToEndOfCompString@@YAXXZ": {
       "address": 108086352,
       "size": 29,
       "scope": "static"
     },
-    "sub_6714470": {
+    "?InitCompStringData@@YAXXZ": {
       "address": 108086384,
       "size": 39,
       "scope": "static"
     },
-    "sub_67144A0": {
+    "?ImeUi_SetCaretPosition@@YAXII@Z": {
       "address": 108086432,
       "size": 29,
       "scope": "static"
     },
-    "sub_67144C0": {
+    "?ImeUi_SetCompStringAppearance@@YAXPAVCImeUiFont_Base@@KPBUtagRECT@@@Z": {
       "address": 108086464,
       "size": 100,
       "scope": "static"
     },
-    "sub_6714530": {
+    "?ImeUi_GetState@@YAKXZ": {
       "address": 108086576,
       "size": 23,
       "scope": "static"
     },
-    "sub_6714550": {
+    "?ImeUi_EnableIme@@YAX_N@Z": {
       "address": 108086608,
       "size": 83,
       "scope": "static"
     },
-    "sub_67145B0": {
+    "?ImeUi_Initialize@@YA_NPAUHWND__@@_N@Z": {
       "address": 108086704,
       "size": 596,
       "scope": "static"
     },
-    "sub_6714810": {
+    "?AW_SendCompString@@YAXXZ": {
       "address": 108087312,
       "size": 151,
       "scope": "static"
     },
-    "sub_67148B0": {
+    "?AW_GetCandidateList@@YAKKKPAPAUtagCANDIDATELIST@@@Z": {
       "address": 108087472,
       "size": 293,
       "scope": "static"
     },
-    "sub_67149E0": {
+    "?AW_ImmGetCompositionString@@YGJKKPAXK@Z": {
       "address": 108087776,
       "size": 302,
       "scope": "static"
     },
-    "sub_6714B10": {
+    "?SendCompString@@YAXXZ": {
       "address": 108088080,
       "size": 103,
       "scope": "static"
     },
-    "sub_6714B80": {
+    "?GetCandidateList@@YAKKKPAPAUtagCANDIDATELIST@@@Z": {
       "address": 108088192,
       "size": 65,
       "scope": "static"
     },
-    "sub_6714BD0": {
+    "?GetImeId@@YAKI@Z": {
       "address": 108088272,
       "size": 585,
       "scope": "static"
     },
-    "sub_6714E20": {
+    "?GetReadingString@@YAXPAUHWND__@@@Z": {
       "address": 108088864,
       "size": 1082,
       "scope": "static"
     },
-    "sub_6715260": {
+    "?ImeUi_IgnoreHotKey@@YA_NPBUtagMSG@@@Z": {
       "address": 108089952,
       "size": 134,
       "scope": "static"
     },
-    "sub_67152F0": {
+    "?ImeUi_FinalizeString@@YAX_N@Z": {
       "address": 108090096,
       "size": 148,
       "scope": "static"
     },
-    "sub_6715390": {
+    "?SetSupportLevel@@YAXK@Z": {
       "address": 108090256,
       "size": 57,
       "scope": "static"
     },
-    "sub_67153D0": {
+    "?SetCompStringColor@@YAXXZ": {
       "address": 108090320,
       "size": 100,
       "scope": "static"
     },
-    "sub_6715440": {
+    "?ImeUi_SetSupportLevel@@YAXK@Z": {
       "address": 108090432,
       "size": 28,
       "scope": "static"
     },
-    "sub_6715460": {
+    "?ImeUi_SetAppearance@@YAXPBU_IMEUI_APPEARANCE@@@Z": {
       "address": 108090464,
       "size": 83,
       "scope": "static"
     },
-    "sub_67154C0": {
+    "?CheckToggleState@@YAXXZ": {
       "address": 108090560,
       "size": 216,
       "scope": "static"
     },
-    "sub_67155A0": {
+    "?ImeUi_SetInsertMode@@YAX_N@Z": {
       "address": 108090784,
       "size": 19,
       "scope": "static"
     },
-    "sub_67155C0": {
+    "?ImeUi_GetCaretStatus@@YA_NXZ": {
       "address": 108090816,
       "size": 28,
       "scope": "static"
     },
-    "sub_67155E0": {
+    "?ImeUi_SetScreenDimension@@YAXII@Z": {
       "address": 108090848,
       "size": 29,
       "scope": "static"
     },
-    "sub_6715600": {
+    "?DrawImeIndicator@@YAXXZ": {
       "address": 108090880,
       "size": 1152,
       "scope": "static"
     },
-    "sub_6715AA0": {
+    "?GetReadingWindowOrientation@@YAXK@Z": {
       "address": 108092064,
       "size": 291,
       "scope": "static"
     },
-    "sub_6715BD0": {
+    "?ImeUi_ToggleLanguageBar@@YAXH@Z": {
       "address": 108092368,
       "size": 337,
       "scope": "static"
     },
-    "sub_6715D30": {
+    "?SetImeApi@@YAXXZ": {
       "address": 108092720,
       "size": 106,
       "scope": "static"
     },
-    "sub_6715DA0": {
+    "?CheckInputLocale@@YAXXZ": {
       "address": 108092832,
       "size": 274,
       "scope": "static"
     },
-    "sub_6715EC0": {
+    "?_strtoul@@YAKPBDPAPAGH@Z": {
       "address": 108093120,
       "size": 146,
       "scope": "static"
     },
-    "sub_6715F60": {
+    "?ImeUi_SetWindow@@YAXPAUHWND__@@@Z": {
       "address": 108093280,
       "size": 10,
       "scope": "static"
-    },
-    "sub_6715F70": {
+    }
+  },
+  "unicows.obj": {
+    "_user32_IsWindowUnicode_Thunk@0": {
       "address": 108093296,
       "size": 37,
       "scope": "static"
     },
-    "sub_6715F95": {
+    "_kernel32_LoadLibraryW_Thunk@0": {
       "address": 108093333,
       "size": 37,
       "scope": "static"
     },
-    "sub_6715FBA": {
+    "_kernel32_lstrcpynW_Thunk@0": {
       "address": 108093370,
       "size": 37,
       "scope": "static"
     },
-    "sub_6715FDF": {
+    "_kernel32_WideCharToMultiByte_Thunk@0": {
       "address": 108093407,
       "size": 37,
       "scope": "static"
     },
-    "sub_6716004": {
+    "_gdi32_GetTextExtentPoint32W_Thunk@0": {
       "address": 108093444,
       "size": 37,
       "scope": "static"
     },
-    "sub_6716029": {
+    "_kernel32_GetVersionExW_Thunk@0": {
       "address": 108093481,
       "size": 37,
       "scope": "static"
     },
-    "sub_671604E": {
+    "_user32_wsprintfW_Thunk@0": {
       "address": 108093518,
       "size": 37,
       "scope": "static"
     },
-    "sub_6716073": {
+    "_user32_LoadStringW_Thunk@0": {
       "address": 108093555,
       "size": 37,
       "scope": "static"
     },
-    "sub_6716098": {
+    "_kernel32_lstrlenW_Thunk@0": {
       "address": 108093592,
       "size": 37,
       "scope": "static"
     },
-    "sub_67160BD": {
+    "_kernel32_GetStringTypeExW_Thunk@0": {
       "address": 108093629,
       "size": 37,
       "scope": "static"
     },
-    "sub_67160E2": {
+    "_kernel32_FormatMessageW_Thunk@0": {
       "address": 108093666,
       "size": 37,
       "scope": "static"
     },
-    "sub_6716107": {
+    "_kernel32_MultiByteToWideChar_Thunk@0": {
       "address": 108093703,
       "size": 37,
       "scope": "static"
     },
-    "sub_671612C": {
+    "_kernel32_lstrcpyW_Thunk@0": {
       "address": 108093740,
       "size": 37,
       "scope": "static"
     },
-    "sub_6716151": {
+    "_kernel32_lstrcatW_Thunk@0": {
       "address": 108093777,
       "size": 37,
       "scope": "static"
     },
-    "sub_6716176": {
+    "_kernel32_GetProcAddress_Thunk@0": {
       "address": 108093814,
       "size": 37,
       "scope": "static"
     },
-    "sub_671619B": {
+    "_user32_SendMessageW_Thunk@0": {
       "address": 108093851,
       "size": 37,
       "scope": "static"
     },
-    "sub_67161C0": {
+    "_GetOrdinal@20": {
       "address": 108093888,
       "size": 125,
       "scope": "static"
     },
-    "sub_671623D": {
+    "_ImageEntryToDataC@12": {
       "address": 108094013,
       "size": 58,
       "scope": "static"
     },
-    "sub_6716277": {
+    "_strcmpiC@8": {
       "address": 108094071,
       "size": 35,
       "scope": "static"
     },
-    "sub_671629A": {
+    "_strncpyC@12": {
       "address": 108094106,
       "size": 63,
       "scope": "static"
     },
-    "sub_67162D9": {
+    "_GetProcAddressInternal@8": {
       "address": 108094169,
       "size": 100,
       "scope": "static"
     },
-    "sub_671633D": {
+    "_driveandpathC@12": {
       "address": 108094269,
       "size": 155,
       "scope": "static"
     },
-    "sub_67163D8": {
+    "_LoadGodot@0": {
       "address": 108094424,
       "size": 707,
       "scope": "static"
     },
-    "sub_671669B": {
+    "_ResolveThunk@20": {
       "address": 108095131,
       "size": 339,
       "scope": "static"
     },
-    "sub_67167EE": {
+    "_GodotFailFormatMessageW@28": {
       "address": 108095470,
       "size": 13,
       "scope": "static"
     },
-    "sub_67167FB": {
+    "_GodotFailGetProcAddress@8": {
       "address": 108095483,
       "size": 5,
       "scope": "static"
     },
-    "sub_6716800": {
+    "_GodotFailGetStringTypeExW@20": {
       "address": 108095488,
       "size": 13,
       "scope": "static"
     },
-    "sub_671680D": {
+    "_GodotFailLoadLibraryW@4": {
       "address": 108095501,
       "size": 13,
       "scope": "static"
     },
-    "sub_671681A": {
+    "_GodotFaillstrcatW@8": {
       "address": 108095514,
       "size": 41,
       "scope": "static"
     },
-    "sub_6716843": {
+    "_GodotFaillstrcpyW@8": {
       "address": 108095555,
       "size": 41,
       "scope": "static"
     },
-    "sub_671686C": {
+    "_GodotFaillstrcpynW@12": {
       "address": 108095596,
       "size": 13,
       "scope": "static"
     },
-    "sub_6716879": {
+    "_GodotFaillstrlenW@4": {
       "address": 108095609,
       "size": 41,
       "scope": "static"
     },
-    "sub_67168A2": {
+    "_GodotFailMultiByteToWideChar@24": {
       "address": 108095650,
       "size": 46,
       "scope": "static"
     },
-    "sub_67168D0": {
+    "_GodotFailWideCharToMultiByte@32": {
       "address": 108095696,
       "size": 46,
       "scope": "static"
     },
-    "sub_67168FE": {
+    "_GodotFailIsWindowUnicode@4": {
       "address": 108095742,
       "size": 41,
       "scope": "static"
     },
-    "sub_6716927": {
+    "_GodotFailLoadStringW@16": {
       "address": 108095783,
       "size": 13,
       "scope": "static"
     },
-    "sub_6716934": {
+    "_GodotFailwsprintfW": {
       "address": 108095796,
       "size": 12,
       "scope": "static"
     },
-    "sub_6716940": {
+    "_GodotFailGetTextExtentPoint32W@16": {
       "address": 108095808,
       "size": 41,
       "scope": "static"
-    },
-    "VerQueryValueA": {
+    }
+  },
+  "crt.obj": {
+    "_VerQueryValueA@16": {
       "address": 108095850,
       "size": 6,
       "scope": "static"
     },
-    "GetFileVersionInfoA": {
+    "_GetFileVersionInfoA@16": {
       "address": 108095856,
       "size": 6,
       "scope": "static"
     },
-    "GetFileVersionInfoSizeA": {
+    "_GetFileVersionInfoSizeA@8": {
       "address": 108095862,
       "size": 6,
       "scope": "static"
     },
-    "ImmIsIME": {
+    "_ImmIsIME@4": {
       "address": 108095868,
       "size": 6,
       "scope": "static"
     },
-    "ImmReleaseContext": {
+    "_ImmReleaseContext@8": {
       "address": 108095874,
       "size": 6,
       "scope": "static"
     },
-    "ImmGetContext": {
+    "_ImmGetContext@4": {
       "address": 108095880,
       "size": 6,
       "scope": "static"
     },
-    "ImmGetConversionStatus": {
+    "_ImmGetConversionStatus@12": {
       "address": 108095886,
       "size": 6,
       "scope": "static"
     },
-    "ImmAssociateContext": {
+    "_ImmAssociateContext@8": {
       "address": 108095892,
       "size": 6,
       "scope": "static"
     },
-    "ImmGetCandidateListA": {
+    "_ImmGetCandidateListA@16": {
       "address": 108095898,
       "size": 6,
       "scope": "static"
     },
-    "ImmGetCandidateListW": {
+    "_ImmGetCandidateListW@16": {
       "address": 108095904,
       "size": 6,
       "scope": "static"
     },
-    "ImmGetCompositionStringW": {
+    "_ImmGetCompositionStringW@16": {
       "address": 108095910,
       "size": 6,
       "scope": "static"
     },
-    "ImmGetCompositionStringA": {
+    "_ImmGetCompositionStringA@16": {
       "address": 108095916,
       "size": 6,
       "scope": "static"
     },
-    "ImmGetIMEFileNameA": {
+    "_ImmGetIMEFileNameA@12": {
       "address": 108095922,
       "size": 6,
       "scope": "static"
     },
-    "ImmGetVirtualKey": {
+    "_ImmGetVirtualKey@4": {
       "address": 108095928,
       "size": 6,
       "scope": "static"
     },
-    "ImmNotifyIME": {
+    "_ImmNotifyIME@16": {
       "address": 108095934,
       "size": 6,
       "scope": "static"
     },
-    "ImmGetOpenStatus": {
+    "_ImmGetOpenStatus@4": {
       "address": 108095940,
       "size": 6,
       "scope": "static"
     },
-    "ImmGetDefaultIMEWnd": {
+    "_ImmGetDefaultIMEWnd@4": {
       "address": 108095946,
       "size": 6,
       "scope": "static"
     },
-    "sub_67169D0": {
+    "??3@YAXPAX@Z": {
       "address": 108095952,
       "size": 11,
       "scope": "static"
@@ -1025,17 +1029,17 @@
       "size": 6,
       "scope": "static"
     },
-    "_purecall": {
+    "__purecall": {
       "address": 108095970,
       "size": 6,
       "scope": "static"
     },
-    "__CxxFrameHandler": {
+    "___CxxFrameHandler": {
       "address": 108095976,
       "size": 6,
       "scope": "static"
     },
-    "free": {
+    "_free": {
       "address": 108095984,
       "size": 6,
       "scope": "static"
@@ -1050,7 +1054,7 @@
       "size": 94,
       "scope": "static"
     },
-    "unknown_libname_1": {
+    "?ArrayUnwindFilter@@YAHPAU_EXCEPTION_POINTERS@@@Z": {
       "address": 108096212,
       "size": 22,
       "scope": "static"
@@ -1060,7 +1064,7 @@
       "size": 47,
       "scope": "static"
     },
-    "_ftol": {
+    "__ftol": {
       "address": 108096288,
       "size": 6,
       "scope": "static"
@@ -1070,12 +1074,12 @@
       "size": 171,
       "scope": "static"
     },
-    "DllEntryPoint": {
+    "__DllMainCRTStartup@12": {
       "address": 108096465,
       "size": 157,
       "scope": "global"
     },
-    "_except_handler3": {
+    "__except_handler3": {
       "address": 108096622,
       "size": 6,
       "scope": "static"
@@ -1085,7 +1089,7 @@
       "size": 6,
       "scope": "static"
     },
-    "_initterm": {
+    "__initterm": {
       "address": 108096634,
       "size": 6,
       "scope": "static"
@@ -1093,16 +1097,6 @@
     "_DllMain@12": {
       "address": 108096640,
       "size": 32,
-      "scope": "static"
-    },
-    "sub_6716CE0": {
-      "address": 108096736,
-      "size": 8,
-      "scope": "static"
-    },
-    "??0IMEInputBox@@QAE@PBUtagLOGFONTA@@@Z_SEH": {
-      "address": 108096744,
-      "size": 10,
       "scope": "static"
     }
   }

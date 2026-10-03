@@ -390,9 +390,7 @@ GENRESULT DcDtBtMaterial::apply( void )
 
 GENRESULT DcDtBtMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE PrimitiveType, VertexBufferDesc *Vertices, U32 StartVertex, U32 NumVertices, U16 *FaceIndices, U32 NumFaceIndices, U32 im_rf_flags ) 
 {
-	IRP_VERTEXBUFFERHANDLE	vb;
-	void					*vbmem;
-	U32						vertex_format, num_verts;
+	VertexBufferAcquire	acquire;
 	GENRESULT				ret;
 
 	if(context->vertex_buffer != IRP_INVALID_VB_HANDLE)
@@ -433,27 +431,19 @@ GENRESULT DcDtBtMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE Pri
 		return	ret;
 	}
 
-	if( SUCCEEDED( vbuffer_manager->acquire_vertex_buffer( Vertices->vertex_format, 
-														   Vertices->num_vertices, 
-														   0, 
-														   DDLOCK_DISCARDCONTENTS|DDLOCK_WRITEONLY,
-														   0,
-														   &vb,
-														   &vbmem,
-														   &vertex_format,
-														   &num_verts ) ) ) {
+	if( SUCCEEDED( vbuffer_manager->acquire_vertex_buffer( (D3DFORMAT)Vertices->vertex_format, Vertices->num_vertices, &acquire ) ) ) {
 		
-		vbuffer_manager->copy_vertex_data( vbmem, vertex_format, Vertices );
+		vbuffer_manager->copy_vertex_data( acquire.lockptr, acquire.vertex_format, Vertices, 0, Vertices->num_vertices );
 		
-		vbuffer_manager->release_vertex_buffer( vb );
+		vbuffer_manager->release_vertex_buffer( &acquire );
 
 		if(num_passes == 1)
 		{
-			ret	=render_pipeline->draw_indexed_primitive_vb( PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
+			ret	=render_pipeline->draw_indexed_primitive_vb( PrimitiveType, acquire.vertex_buffer, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 		}
 		else if(num_passes == 2)
 		{
-			ret	=render_pipeline->draw_indexed_primitive_vb( PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
+			ret	=render_pipeline->draw_indexed_primitive_vb( PrimitiveType, acquire.vertex_buffer, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 			if(ret == GR_OK)
 			{
 				render_pipeline->set_render_state( D3DRS_ALPHABLENDENABLE, TRUE );
@@ -469,7 +459,7 @@ GENRESULT DcDtBtMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE Pri
 				render_pipeline->set_texture_stage_state( 0, D3DTSS_ALPHAARG2, D3DTA_CURRENT);
 				render_pipeline->set_texture_stage_state( 0, D3DTSS_ALPHAOP,   D3DTOP_MODULATE);
 
-				ret	=render_pipeline->draw_indexed_primitive_vb( PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
+				ret	=render_pipeline->draw_indexed_primitive_vb( PrimitiveType, acquire.vertex_buffer, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 
 				render_pipeline->set_render_state( D3DRS_ZFUNC, D3DCMP_LESS );
 			}
@@ -478,8 +468,6 @@ GENRESULT DcDtBtMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE Pri
 		{
 			ASSERT(0);
 		}
-		
-		vbuffer_manager->release_vertex_buffer( vb );
 	}
 
 	return	ret;

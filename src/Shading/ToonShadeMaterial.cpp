@@ -450,27 +450,17 @@ static int _analyzeVFV( U32 fvf, int *offsetNormal, int *offsetTexCoord )
 //-----------------------------------------------------------------------------
 GENRESULT ToonShaderMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE PrimitiveType, VertexBufferDesc *Vertices, U32 StartVertex, U32 NumVertices, U16 *FaceIndices, U32 NumFaceIndices, U32 im_rf_flags ) 
 {
-	IRP_VERTEXBUFFERHANDLE	vb;
-	void										*vbmem;
-	U32											num_verts;
+	VertexBufferAcquire	acquire;
 	U32 fvf = ( Vertices->vertex_format & (~D3DFVF_TEXCOUNT_MASK) ) | D3DFVF_TEX1;
 
-	if( FAILED( vbuffer_manager->acquire_vertex_buffer( fvf,
-														   Vertices->num_vertices, 
-														   0, 
-														   DDLOCK_DISCARDCONTENTS,
-														   0,
-														   &vb,
-														   &vbmem,
-														   &fvf,
-														   &num_verts ) ) ) return GR_OK;
+	if( FAILED( vbuffer_manager->acquire_vertex_buffer( (D3DFORMAT)fvf, Vertices->num_vertices, &acquire ) ) ) return GR_OK;
 
-	vbuffer_manager->copy_vertex_data( vbmem, fvf, Vertices );
+	vbuffer_manager->copy_vertex_data( acquire.lockptr, acquire.vertex_format, Vertices, 0, Vertices->num_vertices );
 
 	// Generates UV values
 	int offsetNormal;
 	int offsetTexCoord;
-	int dataSize = _analyzeVFV( fvf, &offsetNormal, &offsetTexCoord );
+	int dataSize = _analyzeVFV( acquire.vertex_format, &offsetNormal, &offsetTexCoord );
 
 	// calc light vector in object world
 	// #### ToDo Should I need to code each vertext calculation version?
@@ -481,8 +471,8 @@ GENRESULT ToonShaderMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE
 	lv.normalize();
 
 	int			incSize		= dataSize;
-	float		*uvPtr		=	(float*)( (U32)vbmem + offsetTexCoord );
-	Vector	*nrmlPtr	= (Vector*)( (U32)vbmem + offsetNormal );
+	float		*uvPtr		=	(float*)( (U32)acquire.lockptr + offsetTexCoord );
+	Vector	*nrmlPtr	= (Vector*)( (U32)acquire.lockptr + offsetNormal );
 	for ( U32 i = 0; i < Vertices->num_vertices; ++i  )
 	{
 		uvPtr[ 0 ] = dot_product( lv, *nrmlPtr );
@@ -492,12 +482,11 @@ GENRESULT ToonShaderMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE
 		nrmlPtr = (Vector*)( (U32)nrmlPtr + incSize );
 	}
 
-	render_pipeline->release_vertex_buffer( vb );
+	vbuffer_manager->release_vertex_buffer( &acquire );
 
 	GENRESULT gr = render_pipeline->draw_indexed_primitive_vb(
-			PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
+			PrimitiveType, acquire.vertex_buffer, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 
-	vbuffer_manager->release_vertex_buffer( vb );
 
 	return gr;
 }

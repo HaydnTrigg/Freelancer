@@ -162,6 +162,12 @@ MSVC6_ARCHIVE = Path("build/tools/msvc6.0.tar.gz")
 MSVC6_URL = "https://github.com/OmniBlade/decomp.me/releases/download/msvcwin9x/msvc6.0.tar.gz"
 MSVC6_DIR = Path("build/msvc6.0")
 
+# Other toolchains of the same release. A library, or a single object of a
+# library, can be pinned to one of them with a "compiler" entry in objects.json
+# (e.g. "build/msvc6.5pp/Bin/CL.EXE", the VC6 SP5 Processor Pack compiler); it
+# is fetched on demand.
+MSVC_TOOLCHAIN_URL = "https://github.com/OmniBlade/decomp.me/releases/download/msvcwin9x/{name}.tar.gz"
+
 SEVENZIP_MSI = Path("build/tools/7z2601.msi")
 SEVENZIP_MSI_URL = "https://github.com/ip7z/7zip/releases/download/26.01/7z2601.msi"
 SEVENZIP_EXTRACT_DIR = Path("build/tools/7z")
@@ -334,6 +340,21 @@ def _strip_arg_quotes(flag):
 _C_EXTENSIONS = {".c"}
 
 
+def object_options(lib, value):
+    """Options of one entry of a library's "objects" map.
+
+    The value is either the target object name, or a dict
+    {"target": name, "cflags": flags key, "compiler": path} for an object that
+    was built with other switches or another compiler than the rest of the
+    library (statically linked library code, C runtime).
+    Returns (target, flags key, compiler or None for the project default).
+    """
+    opts = value if isinstance(value, dict) else {"target": value}
+    return (opts["target"],
+            opts.get("cflags", lib["cflags"]),
+            opts.get("compiler", lib.get("compiler")))
+
+
 def write_ninja(config, objects):
     lines = []
     cxx = config.get("compiler", "cl.exe")
@@ -363,19 +384,19 @@ def write_ninja(config, objects):
 
     all_objs = []
     for lib_name, lib in objects.items():
-        flags_key = lib["cflags"]
-        c_flags = " ".join(get_flags(flags_key, c_dict))
-        cxx_flags = " ".join(get_flags(flags_key, cxx_dict))
-
-        for src in lib["objects"]:
+        for src, value in lib["objects"].items():
+            _, flags_key, compiler = object_options(lib, value)
             obj = get_target_path(lib_name, src)
             all_objs.append(obj)
             ext = Path(src).suffix.lower()
             if ext in _C_EXTENSIONS:
-                rule, flags_var, flags_str = "compile_c", "cflags", c_flags
+                rule, flags_var, flags_str = "compile_c", "cflags", " ".join(get_flags(flags_key, c_dict))
             else:
-                rule, flags_var, flags_str = "compile_cxx", "cxxflags", cxx_flags
+                rule, flags_var, flags_str = "compile_cxx", "cxxflags", " ".join(get_flags(flags_key, cxx_dict))
             lines.append(f"build {obj}: {rule} {to_forward_path(SOURCE_ROOT + '/' + src)}\n")
+            if compiler:
+                compiler_var = "cc" if rule == "compile_c" else "cxx"
+                lines.append(f"  {compiler_var} = {compiler}\n")
             lines.append(f"  {flags_var} = {flags_str}\n\n")
 
     lines.append("build all: phony $\n")
@@ -390,7 +411,8 @@ def write_objdiff(config, objects):
     for lib_name, lib in objects.items():
         category = lib.get("progress_category", "default")
         delink_name = lib.get("delink", lib_name)
-        for src, target in lib["objects"].items():
+        for src, value in lib["objects"].items():
+            target = object_options(lib, value)[0]
             units.append({
                 "name": to_forward_path(src).rsplit(".", 1)[0],
                 "target_path": get_delink_path(delink_name, target or src),
@@ -430,12 +452,14 @@ def write_compile_commands(config, objects):
     directory = str(Path(SOURCE_ROOT).resolve())
     entries = []
     for lib_name, lib in objects.items():
-        flags_key = lib["cflags"]
-        c_flags = [_strip_arg_quotes(f) for f in get_flags(flags_key, c_dict)]
-        cxx_flags = [_strip_arg_quotes(f) for f in get_flags(flags_key, cxx_dict)]
-        for src in lib["objects"]:
+        for src, value in lib["objects"].items():
+            _, flags_key, unit_compiler = object_options(lib, value)
             ext = Path(src).suffix.lower()
-            compiler, flags = (cc, c_flags) if ext in _C_EXTENSIONS else (cxx, cxx_flags)
+            if ext in _C_EXTENSIONS:
+                compiler, flags = cc, [_strip_arg_quotes(f) for f in get_flags(flags_key, c_dict)]
+            else:
+                compiler, flags = cxx, [_strip_arg_quotes(f) for f in get_flags(flags_key, cxx_dict)]
+            compiler = unit_compiler or compiler
             file_path = str(Path(SOURCE_ROOT, src).resolve())
             compile_flag = "/c" if is_msvc else "-c"
             entries.append({
@@ -497,6 +521,28 @@ def ensure_tools():
         MSVC6_DIR.mkdir(parents=True, exist_ok=True)
         with tarfile.open(MSVC6_ARCHIVE) as tar:
             tar.extractall(MSVC6_DIR)
+
+    compilers = {}
+    for lib_name, lib in objects.items():
+        for value in lib["objects"].values():
+            compiler = object_options(lib, value)[2]
+            if compiler:
+                compilers.setdefault(compiler, lib_name)
+    for compiler, lib_name in compilers.items():
+        if Path(compiler).exists():
+            info(f"[{lib_name}] {compiler} already present, skipping toolchain download")
+            continue
+        parts = Path(compiler).parts
+        if len(parts) < 3 or parts[0] != "build":
+            warn(f"[{lib_name}] compiler {compiler} not found and not under build/<toolchain>/")
+            continue
+        toolchain_dir = Path(parts[0]) / parts[1]
+        archive = Path("build/tools") / f"{parts[1]}.tar.gz"
+        download_file(MSVC_TOOLCHAIN_URL.format(name=parts[1]), archive)
+        info(f"extracting {archive} → {toolchain_dir}")
+        toolchain_dir.mkdir(parents=True, exist_ok=True)
+        with tarfile.open(archive) as tar:
+            tar.extractall(toolchain_dir)
 
 
 def verify_orig():

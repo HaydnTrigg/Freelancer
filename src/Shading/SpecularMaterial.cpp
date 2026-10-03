@@ -127,9 +127,7 @@ void SpecularMaterial::texgen_specularMap( MaterialContext *context, BaseMateria
 //-----------------------------------------------------------------------------
 GENRESULT SpecularMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE PrimitiveType, VertexBufferDesc *Vertices, U32 StartVertex, U32 NumVertices, U16 *FaceIndices, U32 NumFaceIndices, U32 im_rf_flags ) 
 {
-	IRP_VERTEXBUFFERHANDLE	vb;
-	void										*vbmem;
-	U32											num_verts;
+	VertexBufferAcquire	acquire;
 	U32			fvf;
 
 	float		vValue = d3d_material.dvPower * (1/_SPC_MAXSHININESS);
@@ -140,13 +138,12 @@ GENRESULT SpecularMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE P
 	if ( multiPass )
 	{
 		fvf = Vertices->vertex_format + D3DFVF_TEX1;																// append second stage UVs
-		if( FAILED( vbuffer_manager->acquire_vertex_buffer( fvf, Vertices->num_vertices, 0, DDLOCK_DISCARDCONTENTS,
-													   0, &vb, &vbmem, &fvf, &num_verts ) ) ) return GR_OK;
+		if( FAILED( vbuffer_manager->acquire_vertex_buffer( (D3DFORMAT)fvf, Vertices->num_vertices, &acquire ) ) ) return GR_OK;
 
-		vbuffer_manager->copy_vertex_data( vbmem, fvf, Vertices );
-		VBIterator vbi( vbmem, fvf, Vertices->num_vertices );
+		vbuffer_manager->copy_vertex_data( acquire.lockptr, acquire.vertex_format, Vertices, 0, Vertices->num_vertices );
+		VBIterator vbi( acquire.lockptr, acquire.vertex_format, Vertices->num_vertices );
 		texgen_specularMap( context, vbi, vValue );
-		render_pipeline->release_vertex_buffer( vb );
+		vbuffer_manager->release_vertex_buffer( &acquire );
 
 		// set second stage texture states
 		render_pipeline->set_texture_stage_state( 1, D3DTSS_ADDRESSU, D3DTADDRESS_CLAMP  );
@@ -156,8 +153,7 @@ GENRESULT SpecularMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE P
 		render_pipeline->set_texture_stage_state( 1, D3DTSS_COLORARG2, D3DTA_CURRENT );
 		render_pipeline->set_texture_stage_state( 1, D3DTSS_ALPHAOP, D3DTOP_DISABLE );
 
-		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
-		vbuffer_manager->release_vertex_buffer( vb );
+		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, acquire.vertex_buffer, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 	}
 	else
 #endif
@@ -168,13 +164,12 @@ GENRESULT SpecularMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE P
 
 		// then add Specular mapped texture
 		fvf = ( Vertices->vertex_format & (~D3DFVF_TEXCOUNT_MASK) ) | D3DFVF_TEX1;	// needs one texcoord
-		if( FAILED( vbuffer_manager->acquire_vertex_buffer( fvf, Vertices->num_vertices, 0, DDLOCK_DISCARDCONTENTS,
-													   0, &vb, &vbmem, &fvf, &num_verts ) ) ) return GR_OK;
+		if( FAILED( vbuffer_manager->acquire_vertex_buffer( (D3DFORMAT)fvf, Vertices->num_vertices, &acquire ) ) ) return GR_OK;
 
-		vbuffer_manager->copy_vertex_data( vbmem, fvf, Vertices );
-		VBIterator vbi( vbmem, fvf, Vertices->num_vertices );
+		vbuffer_manager->copy_vertex_data( acquire.lockptr, acquire.vertex_format, Vertices, 0, Vertices->num_vertices );
+		VBIterator vbi( acquire.lockptr, acquire.vertex_format, Vertices->num_vertices );
 		texgen_specularMap( context, vbi, vValue );
-		render_pipeline->release_vertex_buffer( vb );
+		vbuffer_manager->release_vertex_buffer( &acquire );
 
 		// set second texture states
 		render_pipeline->set_render_state( D3DRS_LIGHTING, FALSE );
@@ -188,8 +183,7 @@ GENRESULT SpecularMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE P
 		render_pipeline->set_texture_stage_state( 0, D3DTSS_ADDRESSU, D3DTADDRESS_CLAMP  );
 		render_pipeline->set_texture_stage_state( 0, D3DTSS_ADDRESSV, D3DTADDRESS_CLAMP  );
 
-		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
-		vbuffer_manager->release_vertex_buffer( vb );
+		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, acquire.vertex_buffer, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 	}
 	return GR_OK;
 }
@@ -257,9 +251,7 @@ void SpecularGlossMaterial::texgen_specularMap( MaterialContext *context, BaseMa
 //-----------------------------------------------------------------------------
 GENRESULT SpecularGlossMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE PrimitiveType, VertexBufferDesc *Vertices, U32 StartVertex, U32 NumVertices, U16 *FaceIndices, U32 NumFaceIndices, U32 im_rf_flags ) 
 {
-	IRP_VERTEXBUFFERHANDLE	vb;
-	void										*vbmem;
-	U32											num_verts;
+	VertexBufferAcquire	acquire;
 	U32			fvf;
 
 	BOOL multiPass = m_numPass >= 2;
@@ -285,16 +277,14 @@ GENRESULT SpecularGlossMaterial::render( MaterialContext *context, D3DPRIMITIVET
 		render_pipeline->set_texture_stage_state( 0, D3DTSS_ADDRESSV, D3DTADDRESS_CLAMP  );
 
 		fvf = ( Vertices->vertex_format & (~D3DFVF_TEXCOUNT_MASK) ) | D3DFVF_TEX1;	// needs one texcoord
-		if( FAILED( vbuffer_manager->acquire_vertex_buffer( fvf, Vertices->num_vertices, 0, DDLOCK_DISCARDCONTENTS,
-													   0, &vb, &vbmem, &fvf, &num_verts ) ) ) return GR_OK;
+		if( FAILED( vbuffer_manager->acquire_vertex_buffer( (D3DFORMAT)fvf, Vertices->num_vertices, &acquire ) ) ) return GR_OK;
 
-		vbuffer_manager->copy_vertex_data( vbmem, fvf, Vertices );
-		VBIterator vbi( vbmem, fvf, Vertices->num_vertices );
+		vbuffer_manager->copy_vertex_data( acquire.lockptr, acquire.vertex_format, Vertices, 0, Vertices->num_vertices );
+		VBIterator vbi( acquire.lockptr, acquire.vertex_format, Vertices->num_vertices );
 		texgen_specularMap( context, vbi, vValue );
-		render_pipeline->release_vertex_buffer( vb );
+		vbuffer_manager->release_vertex_buffer( &acquire );
 
-		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
-		vbuffer_manager->release_vertex_buffer( vb );
+		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, acquire.vertex_buffer, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 
 		// Then Draw gloss map
 		render_pipeline->set_render_state( D3DRS_ZFUNC , D3DCMP_LESSEQUAL  );

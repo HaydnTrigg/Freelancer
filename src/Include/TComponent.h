@@ -332,7 +332,7 @@ template <class ClassType, class DescType>
 GENRESULT DAComponentFactoryBase<ClassType,DescType>::QueryInterface (const C8 *interface_name, void **instance)
 {
 	*instance = 0;
-	if (strcmp(interface_name, "IComponentFactory") != 0)
+	if (strcmp(interface_name, IID_IComponentFactory) != 0)
 		return GR_INTERFACE_UNSUPPORTED;
 
 	*instance = this;

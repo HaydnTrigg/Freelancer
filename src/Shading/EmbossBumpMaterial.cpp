@@ -104,9 +104,7 @@ void EmbossBumpMaterial::texgen_bumpMap( MaterialContext *context, BaseMaterial:
 //-----------------------------------------------------------------------------
 GENRESULT EmbossBumpMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE PrimitiveType, VertexBufferDesc *Vertices, U32 StartVertex, U32 NumVertices, U16 *FaceIndices, U32 NumFaceIndices, U32 im_rf_flags ) 
 {
-	IRP_VERTEXBUFFERHANDLE	vb;
-	void										*vbmem;
-	U32											num_verts;
+	VertexBufferAcquire	acquire;
 	U32											fvf;
 
 	BOOL multiPass = m_numPass >= 2;
@@ -154,15 +152,13 @@ GENRESULT EmbossBumpMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE
 		render_pipeline->set_texture_stage_texture( 0, id );
 
 		fvf = ( Vertices->vertex_format & (~D3DFVF_TEXCOUNT_MASK) ) | D3DFVF_TEX1;	// needs one texcoord
-		if( FAILED( vbuffer_manager->acquire_vertex_buffer( fvf, Vertices->num_vertices, 0, DDLOCK_DISCARDCONTENTS,
-													   0, &vb, &vbmem, &fvf, &num_verts ) ) ) return GR_OK;
+		if( FAILED( vbuffer_manager->acquire_vertex_buffer( (D3DFORMAT)fvf, Vertices->num_vertices, &acquire ) ) ) return GR_OK;
 
-		vbuffer_manager->copy_vertex_data( vbmem, fvf, Vertices );
-		VBIterator vbi( vbmem, fvf, Vertices->num_vertices );
+		vbuffer_manager->copy_vertex_data( acquire.lockptr, acquire.vertex_format, Vertices, 0, Vertices->num_vertices );
+		VBIterator vbi( acquire.lockptr, acquire.vertex_format, Vertices->num_vertices );
 		texgen_bumpMap( context, vbi, offset );
-		render_pipeline->release_vertex_buffer( vb );
-		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
-		vbuffer_manager->release_vertex_buffer( vb );
+		vbuffer_manager->release_vertex_buffer( &acquire );
+		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, acquire.vertex_buffer, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 #endif
 
 		// 3rd stage

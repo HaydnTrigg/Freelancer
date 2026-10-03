@@ -50,9 +50,7 @@ GENRESULT ReflectionMaterial::load_from_filesystem( IFileSystem *IFS )
 //-----------------------------------------------------------------------------
 GENRESULT ReflectionMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE PrimitiveType, VertexBufferDesc *Vertices, U32 StartVertex, U32 NumVertices, U16 *FaceIndices, U32 NumFaceIndices, U32 im_rf_flags ) 
 {
-	IRP_VERTEXBUFFERHANDLE	vb;
-	void										*vbmem;
-	U32											num_verts;
+	VertexBufferAcquire	acquire;
 	U32											fvf;
 
 	BOOL multiPass = m_numPass >= 2;
@@ -74,13 +72,12 @@ GENRESULT ReflectionMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE
 
 		// then add Reflection mapped texture
 		fvf = ( Vertices->vertex_format & (~D3DFVF_TEXCOUNT_MASK) ) | D3DFVF_TEX1;	// needs one texcoord
-		if( FAILED( vbuffer_manager->acquire_vertex_buffer( fvf, Vertices->num_vertices, 0, DDLOCK_DISCARDCONTENTS,
-													   0, &vb, &vbmem, &fvf, &num_verts ) ) ) return GR_OK;
+		if( FAILED( vbuffer_manager->acquire_vertex_buffer( (D3DFORMAT)fvf, Vertices->num_vertices, &acquire ) ) ) return GR_OK;
 
-		vbuffer_manager->copy_vertex_data( vbmem, fvf, Vertices );
-		VBIterator vbi( vbmem, fvf, Vertices->num_vertices );
+		vbuffer_manager->copy_vertex_data( acquire.lockptr, acquire.vertex_format, Vertices, 0, Vertices->num_vertices );
+		VBIterator vbi( acquire.lockptr, acquire.vertex_format, Vertices->num_vertices );
 		texgen_sphereMap( context, vbi );
-		render_pipeline->release_vertex_buffer( vb );
+		vbuffer_manager->release_vertex_buffer( &acquire );
 
 		// set second texture states
 		render_pipeline->set_render_state( D3DRS_LIGHTING, FALSE );
@@ -91,10 +88,9 @@ GENRESULT ReflectionMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE
 
 		render_pipeline->set_texture_stage_texture( 0, Textures[ 1 ].frame.rp_texture_id );
 
-		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
+		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, acquire.vertex_buffer, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 
 //		apply();
-		vbuffer_manager->release_vertex_buffer( vb );
 	}
 
 	return GR_OK;
@@ -145,9 +141,7 @@ GENRESULT ReflectionGlossMaterial::apply( void )
 //-----------------------------------------------------------------------------
 GENRESULT ReflectionGlossMaterial::render( MaterialContext *context, D3DPRIMITIVETYPE PrimitiveType, VertexBufferDesc *Vertices, U32 StartVertex, U32 NumVertices, U16 *FaceIndices, U32 NumFaceIndices, U32 im_rf_flags ) 
 {
-	IRP_VERTEXBUFFERHANDLE	vb;
-	void										*vbmem;
-	U32											num_verts;
+	VertexBufferAcquire	acquire;
 	U32											fvf;
 
 	BOOL multiPass = m_numPass >= 2;
@@ -169,16 +163,14 @@ GENRESULT ReflectionGlossMaterial::render( MaterialContext *context, D3DPRIMITIV
 		render_pipeline->set_texture_stage_texture( 0, Textures[ 1 ].frame.rp_texture_id );
 
 		fvf = ( Vertices->vertex_format & (~D3DFVF_TEXCOUNT_MASK) ) | D3DFVF_TEX1;	// needs one texcoord
-		if( FAILED( vbuffer_manager->acquire_vertex_buffer( fvf, Vertices->num_vertices, 0, DDLOCK_DISCARDCONTENTS,
-													   0, &vb, &vbmem, &fvf, &num_verts ) ) ) return GR_OK;
+		if( FAILED( vbuffer_manager->acquire_vertex_buffer( (D3DFORMAT)fvf, Vertices->num_vertices, &acquire ) ) ) return GR_OK;
 
-		vbuffer_manager->copy_vertex_data( vbmem, fvf, Vertices );
-		VBIterator vbi( vbmem, fvf, Vertices->num_vertices );
+		vbuffer_manager->copy_vertex_data( acquire.lockptr, acquire.vertex_format, Vertices, 0, Vertices->num_vertices );
+		VBIterator vbi( acquire.lockptr, acquire.vertex_format, Vertices->num_vertices );
 		texgen_sphereMap( context, vbi );
-		render_pipeline->release_vertex_buffer( vb );
+		vbuffer_manager->release_vertex_buffer( &acquire );
 
-		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, vb, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
-		vbuffer_manager->release_vertex_buffer( vb );
+		render_pipeline->draw_indexed_primitive_vb( PrimitiveType, acquire.vertex_buffer, StartVertex, NumVertices, FaceIndices, NumFaceIndices, 0 );
 
 		// Then draw gloss map data
 		render_pipeline->set_render_state( D3DRS_ZFUNC , D3DCMP_LESSEQUAL  );

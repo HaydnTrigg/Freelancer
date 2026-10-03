@@ -57,7 +57,7 @@
     {
       "start": 116920320,
       "end": 116920691,
-      "name": "sub_6F81000",
+      "name": "?CreateTextures@BigImage@@AAEHPAUIImageSource@@PAVPixelFormatID@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -67,7 +67,7 @@
     {
       "start": 116920704,
       "end": 116922881,
-      "name": "sub_6F81180",
+      "name": "?CreateTextures@BigImage@@AAEHPAVPixelFormatID@@0PAEHHH@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -77,7 +77,7 @@
     {
       "start": 116922896,
       "end": 116922940,
-      "name": "sub_6F81A10",
+      "name": "?NextPowerOfTwo@@YAHH@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -97,7 +97,7 @@
     {
       "start": 116922992,
       "end": 116923005,
-      "name": "sub_6F81A70",
+      "name": "??0PixelFormatID@@QAE@ABV0@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -107,7 +107,7 @@
     {
       "start": 116923008,
       "end": 116923858,
-      "name": "sub_6F81A80",
+      "name": "?UpdateTextures@BigImage@@UAG?AW4GENRESULT@@PAEPAVPixelFormatID@@KKH@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -117,7 +117,7 @@
     {
       "start": 116923872,
       "end": 116923880,
-      "name": "sub_6F81DE0",
+      "name": "?Reserved@BigImage@@UAG?AW4GENRESULT@@PAX@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -127,7 +127,7 @@
     {
       "start": 116923888,
       "end": 116924506,
-      "name": "sub_6F81DF0",
+      "name": "?CalcUVExtents@BigImage@@AAEXABUtagRECT@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -137,7 +137,7 @@
     {
       "start": 116924512,
       "end": 116925127,
-      "name": "sub_6F82060",
+      "name": "?RenderRects@BigImage@@UAGXPAUtagRECT@@0@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -147,7 +147,7 @@
     {
       "start": 116925136,
       "end": 116925203,
-      "name": "sub_6F822D0",
+      "name": "?RECT_Normalize@@YAHPAUtagRECT@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -157,7 +157,7 @@
     {
       "start": 116925216,
       "end": 116925292,
-      "name": "Register_BigImageFactory",
+      "name": "?bigimage_startup@@YAXXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -167,7 +167,7 @@
     {
       "start": 116925296,
       "end": 116925355,
-      "name": "sub_6F82370",
+      "name": "?QueryInterface@?$DAComponentFactoryBase@U?$DAComponent@VBigImage@@@@UBIGIMAGEDESC@@@@UAG?AW4GENRESULT@@PBDPAPAX@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -177,7 +177,7 @@
     {
       "start": 116925360,
       "end": 116925376,
-      "name": "sub_6F823B0",
+      "name": "?AddRef@?$DAComponentFactoryBase@U?$DAComponent@VBigImage@@@@UBIGIMAGEDESC@@@@UAGKXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -187,7 +187,7 @@
     {
       "start": 116925376,
       "end": 116925419,
-      "name": "sub_6F823C0",
+      "name": "?Release@?$DAComponentFactoryBase@U?$DAComponent@VBigImage@@@@UBIGIMAGEDESC@@@@UAGKXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -197,7 +197,7 @@
     {
       "start": 116925424,
       "end": 116926004,
-      "name": "sub_6F823F0",
+      "name": "?CreateInstance@?$DAComponentFactory@U?$DAComponent@VBigImage@@@@UBIGIMAGEDESC@@@@UAG?AW4GENRESULT@@PAUDACOMDESC@@PAPAX@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -207,7 +207,7 @@
     {
       "start": 116926016,
       "end": 116926019,
-      "name": "nullsub_1",
+      "name": "?RenderSquare@BigImage@@UAGXPAUtagRECT@@PAVVector@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -217,7 +217,7 @@
     {
       "start": 116926032,
       "end": 116926057,
-      "name": "sub_6F82650",
+      "name": "?GetDimensions@BigImage@@UBGXAAK0@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -227,7 +227,7 @@
     {
       "start": 116926064,
       "end": 116926089,
-      "name": "sub_6F82670",
+      "name": "?SetAlpha@BigImage@@UAGXM@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -237,7 +237,7 @@
     {
       "start": 116926096,
       "end": 116926183,
-      "name": "sub_6F82690",
+      "name": "?SetColor@BigImage@@UAGXPAVVector@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -247,7 +247,7 @@
     {
       "start": 116926192,
       "end": 116926202,
-      "name": "sub_6F826F0",
+      "name": "?GetNumTextures@BigImage@@UAGKXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -257,7 +257,7 @@
     {
       "start": 116926208,
       "end": 116926271,
-      "name": "sub_6F82700",
+      "name": "?GetTexture@BigImage@@UAG?AW4GENRESULT@@HPAKPAUtagRECT@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -267,7 +267,7 @@
     {
       "start": 116926272,
       "end": 116926295,
-      "name": "sub_6F82740",
+      "name": "?free@?$COMPTR@UIRenderPipeline8B@@@@QAEXXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -277,7 +277,7 @@
     {
       "start": 116926304,
       "end": 116926480,
-      "name": "sub_6F82760",
+      "name": "?QueryInterface@?$DAComponent@VBigImage@@@@UAG?AW4GENRESULT@@PBDPAPAX@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -287,7 +287,7 @@
     {
       "start": 116926480,
       "end": 116926496,
-      "name": "sub_6F82810",
+      "name": "?AddRef@?$DAComponent@VBigImage@@@@UAGKXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -297,7 +297,7 @@
     {
       "start": 116926496,
       "end": 116926668,
-      "name": "sub_6F82820",
+      "name": "?Release@?$DAComponent@VBigImage@@@@UAGKXZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -317,7 +317,7 @@
     {
       "start": 116926704,
       "end": 116926710,
-      "name": "sub_6F828F0",
+      "name": "?get_pf_to_d3d_table@@YAPBW4_D3DFORMAT@@XZ",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -327,7 +327,7 @@
     {
       "start": 116926720,
       "end": 116926747,
-      "name": "sub_6F82900",
+      "name": "?d3d_to_pf@@YA?AW4PFenum@@W4_D3DFORMAT@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -337,7 +337,7 @@
     {
       "start": 116926752,
       "end": 116926781,
-      "name": "sub_6F82920",
+      "name": "?pf_to_pixel_format@@YAPBUPixelFormatDesc@@W4PFenum@@@Z",
       "thunk": false,
       "lib": false,
       "static": false,
@@ -357,7 +357,7 @@
     {
       "start": 116926800,
       "end": 116926847,
-      "name": "__alloca_probe",
+      "name": "__chkstk",
       "thunk": false,
       "lib": true,
       "static": false,
@@ -377,7 +377,7 @@
     {
       "start": 116926854,
       "end": 116926860,
-      "name": "_purecall",
+      "name": "__purecall",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -387,7 +387,7 @@
     {
       "start": 116926860,
       "end": 116926866,
-      "name": "_ftol",
+      "name": "__ftol",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -407,7 +407,7 @@
     {
       "start": 116927037,
       "end": 116927194,
-      "name": "DllEntryPoint",
+      "name": "__DllMainCRTStartup@12",
       "thunk": false,
       "lib": true,
       "static": false,
@@ -417,7 +417,7 @@
     {
       "start": 116927194,
       "end": 116927200,
-      "name": "_initterm",
+      "name": "__initterm",
       "thunk": true,
       "lib": false,
       "static": false,
@@ -428,14 +428,14 @@
   "names": [
     {
       "addr": 116925216,
-      "name": "Register_BigImageFactory",
+      "name": "?bigimage_startup@@YAXXZ",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 116926016,
-      "name": "nullsub_1",
+      "name": "?RenderSquare@BigImage@@UAGXPAUtagRECT@@PAVVector@@@Z",
       "public": false,
       "weak": false,
       "is_func": true
@@ -456,7 +456,7 @@
     },
     {
       "addr": 116926800,
-      "name": "__alloca_probe",
+      "name": "__chkstk",
       "public": false,
       "weak": false,
       "is_func": true
@@ -484,14 +484,14 @@
     },
     {
       "addr": 116926854,
-      "name": "_purecall",
+      "name": "__purecall",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 116926860,
-      "name": "_ftol",
+      "name": "__ftol",
       "public": false,
       "weak": false,
       "is_func": true
@@ -505,105 +505,154 @@
     },
     {
       "addr": 116927037,
-      "name": "DllEntryPoint",
+      "name": "__DllMainCRTStartup@12",
       "public": true,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 116927194,
-      "name": "_initterm",
+      "name": "__initterm",
       "public": false,
       "weak": false,
       "is_func": true
     },
     {
       "addr": 116928512,
-      "name": "DACOM_Acquire",
+      "name": "__imp__DACOM_Acquire",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116928516,
-      "name": "FDUMP",
+      "name": "__imp__FDUMP",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116928524,
-      "name": "_vsnprintf",
+      "name": "__imp___vsnprintf",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116928528,
-      "name": "__imp__purecall",
+      "name": "__imp___purecall",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116928532,
-      "name": "free",
+      "name": "__imp__free",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116928536,
-      "name": "malloc",
+      "name": "__imp__malloc",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116928540,
-      "name": "__imp_??2@YAPAXI@Z",
+      "name": "__imp__operator_new",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116928544,
-      "name": "__imp__initterm",
+      "name": "__imp___initterm",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116928548,
-      "name": "__imp_??3@YAXPAX@Z",
+      "name": "__imp__operator_delete",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116928552,
-      "name": "__imp__ftol",
+      "name": "__imp___ftol",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116928556,
-      "name": "_adjust_fdiv",
+      "name": "__imp___adjust_fdiv",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116928564,
-      "name": "SetRect",
+      "name": "__imp__SetRect@20",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 116928604,
+      "name": "__real@3f800000",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 116928608,
+      "name": "__real@00000000",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 116928616,
+      "name": "__real@3fe0000000000000",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116928624,
-      "name": "BigImage_vtbl",
+      "name": "??_7?$DAComponentFactory@U?$DAComponent@VBigImage@@@@UBIGIMAGEDESC@@@@6B@",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 116928640,
+      "name": "??_7BigImage@@6B@",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 116928688,
+      "name": "??_7?$DAComponent@VBigImage@@@@6B@",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 116928736,
+      "name": "__real@437f0000",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 116928740,
+      "name": "?_entries@?1??_GetEntriesIn@BigImage@@SGPBU_DACOM_INTMAP_ENTRY@@XZ@4QBU3@B",
       "public": false,
       "weak": false,
       "is_func": false
@@ -666,91 +715,140 @@
     },
     {
       "addr": 116932608,
-      "name": "First",
+      "name": "___xc_a",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116932612,
-      "name": "Last",
+      "name": "___xc_z",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 116932624,
+      "name": "?vrt_index@?1??RenderRects@BigImage@@UAGXPAUtagRECT@@0@Z@4PAGA",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116932636,
-      "name": "aFailedToSetTex",
+      "name": "??_C@_0CD@DBCJ@?5failed?5to?5set?5texture?5level?5dat@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116932672,
-      "name": "aSDWarningGener",
+      "name": "??_C@_0BM@LNA@?$CFs?$CI?$CFd?$CJ?5?3?5WARNING?3General?3?$CFs?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116932704,
-      "name": "aCWorkBuildsDal",
+      "name": "??_C@_0EB@EILD@C?3?2work?2builds?2dalibs?2dalibs?9bui@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116932772,
-      "name": "Format",
+      "name": "??_C@_0CN@FEKO@Failed?5to?5allocate?5?$CFd?5by?5?$CFd?0?5?$CFd?5@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116932820,
-      "name": "aSDNoticeGenera",
+      "name": "??_C@_0BL@BCBD@?$CFs?$CI?$CFd?$CJ?5?3?5NOTICE?3General?3?$CFs?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116932848,
-      "name": "aBigimage",
+      "name": "??_C@_08DCEH@BigImage?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116932860,
-      "name": "a111Icomponentf",
+      "name": "??_C@_0BH@MPLB@1?411_IComponentFactory?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116932884,
-      "name": "a111Itexturelib",
+      "name": "??_C@_0BG@OJFP@1?411_ITextureLibraryA?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116932908,
-      "name": "a111Ibigimage",
+      "name": "??_C@_0P@FOOC@1?411_IBigImage?$AA@",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116932924,
-      "name": "a111Ibigimage2",
+      "name": "??_C@_0BA@DGOA@1?411_IBigImage2?$AA@",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 116932944,
+      "name": "_pf_to_d3d_table",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 116933032,
+      "name": "_pf_to_pixel_format_table",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 116934176,
+      "name": "___proc_attached",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 116934180,
+      "name": "__adjust_fdiv",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 116934184,
+      "name": "___onexitend",
       "public": false,
       "weak": false,
       "is_func": false
     },
     {
       "addr": 116934188,
-      "name": "Block",
+      "name": "___onexitbegin",
+      "public": false,
+      "weak": false,
+      "is_func": false
+    },
+    {
+      "addr": 116934192,
+      "name": "__pRawDllMain",
       "public": false,
       "weak": false,
       "is_func": false
