@@ -1,3 +1,4 @@
+#if 0
 #include "BaseMaterial.cpp"
 #include "BumpMaterial.cpp"
 #include "DcDtBtEcMaterial.cpp"
@@ -22,3 +23,4 @@
 #include "StateMaterial.cpp"
 #include "ToonShadeMaterial.cpp"
 #include "TwoSidedMaterial.cpp"
+#endif
